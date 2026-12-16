@@ -441,7 +441,9 @@ function gpsAccessIssue(){
   try{const policy=document.permissionsPolicy||document.featurePolicy;if(policy&&typeof policy.allowsFeature==='function'&&!policy.allowsFeature('geolocation'))return 'Location is blocked by the page or hosting permissions policy. Open the HTTPS form directly in a browser tab, not inside an embedded preview.';}catch(e){}
   return '';
 }
-function gpsLocalNote(){return location.protocol==='https:'?'': ' This is a local or non-HTTPS page; the browser may block its location permission. Use the approved private HTTPS link if capture fails.';}
+function gpsIsLocalPage(){const p=location.protocol,h=location.hostname;return p!=='https:'&&!(p==='http:'&&(h==='localhost'||h==='127.0.0.1'||h==='[::1]'));}
+function gpsLocalNote(){return gpsIsLocalPage()?' This is a local or non-HTTPS page; the browser may block its location permission. Use the approved private HTTPS link if capture fails.':'';}
+function gpsLocalDeniedText(){return 'Location blocked because this form was opened as a file ('+location.protocol+'//), not from an https:// link. Phone browsers always refuse location to downloaded or forwarded HTML files, so changing phone settings will not fix this. Open the approved https:// form link in '+(isIOS?'Safari':'Chrome')+' and tap Capture / retry GPS.';}
 function gpsPermissionHelp(){return isAndroid?'Turn on phone Location; in Settings > Apps > Chrome > Permissions > Location choose Allow only while using the app and enable precise location. In Chrome > Settings > Site settings > Location, allow this site. Return and tap Capture / retry GPS.':isIOS?'On iPhone/iPad, turn on Settings > Privacy & Security > Location Services. Choose Safari Websites (or your browser), allow while using and enable Precise Location. In Settings > Apps > Safari > Location choose Ask or Allow. Open the site in Safari, check Page Menu > Website Settings > Location, then tap Capture / retry GPS.':'Enable device Location Services, allow this browser and this site to access location, then tap Capture / retry GPS.';}
 let gpsCheckSequence=0;
 function checkGPSAccess(){
@@ -466,7 +468,7 @@ function captureGPS(){
   $('gpsAccessStatus').textContent=isIOS?'Safari: if asked, choose Allow. Keep the browser visible after the camera closes.':'Allow the browser location prompt and keep this page open.';
   $('gpsAccessStatus').classList.remove('warn');
   gpsDeadline=setTimeout(()=>{if(!finishGPS(token))return;gpsStatusText('No location received. '+gpsPermissionHelp()+gpsLocalNote(),true);$('gpsHelp').open=true;checkGPSAccess();},110000);
-  function fail(e){if(!finishGPS(token))return;const denied=e&&e.code===1;gpsStatusText(denied?'Location permission denied. '+gpsPermissionHelp()+gpsLocalNote():'Location could not be obtained. '+gpsPermissionHelp()+' Move outdoors if possible.'+gpsLocalNote(),true);$('gpsHelp').open=true;checkGPSAccess();}
+  function fail(e){if(!finishGPS(token))return;const denied=e&&e.code===1;if(denied&&gpsIsLocalPage()&&(isAndroid||isIOS)){gpsStatusText(gpsLocalDeniedText(),true);$('gpsHelp').open=true;$('gpsAccessStatus').textContent='This is a browser restriction on local files, not a phone settings problem.';$('gpsAccessStatus').classList.add('warn');return;}gpsStatusText(denied?'Location permission denied. '+gpsPermissionHelp()+gpsLocalNote():'Location could not be obtained. '+gpsPermissionHelp()+' Move outdoors if possible.'+gpsLocalNote(),true);$('gpsHelp').open=true;checkGPSAccess();}
   function accept(p){
     if(token!==gpsToken)return false;
     const c=p&&p.coords,stamp=p&&p.timestamp;
