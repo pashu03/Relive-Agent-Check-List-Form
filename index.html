@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>Relive Agent Check List - Android + Apple GPS | Shared All Details v38</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>Relive Agent Check List - Android + Apple GPS | Shared All Details v54</title>
 <style>
 :root{--ink:#17352e;--muted:#62736d;--line:#d9e4df;--green:#126747;--paper:#fff;--bg:#edf3ef;--warn:#9a4e0b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:900px;margin:auto;padding:22px 16px 40px}header{background:#104b38;color:#fff;border-radius:18px;padding:22px 24px;margin-bottom:16px}header small{letter-spacing:.14em;color:#bce3cf;font-weight:700}h1{font-size:clamp(23px,4vw,33px);line-height:1.2;margin:7px 0}header p{margin:0;color:#d5e9df}section,details.master,.privacy{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:14px 0;padding:18px 20px}h2{margin:0 0 15px;font-size:18px;display:flex;align-items:center;gap:10px}h2 span{display:grid;place-items:center;background:#e6f2eb;color:var(--green);width:30px;height:30px;border-radius:8px;font-size:13px;font-weight:750}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}.wide{grid-column:1/-1}.field label,.label{display:block;font-weight:650;margin-bottom:5px}input,select,textarea,button{font:inherit}input:not([type=checkbox]),select,textarea{width:100%;min-height:44px;border:1px solid #bdcec5;border-radius:8px;padding:10px 11px;background:#fff;color:var(--ink);font-size:16px}textarea{resize:vertical;min-height:75px}input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid #8dccb5;outline-offset:1px}input[readonly],select:disabled{background:#f0f4f1;color:#60736b}input[type=file]{display:none}.hint,.status{font-size:12px;color:var(--muted);margin:5px 0 0;overflow-wrap:anywhere}.warn{color:var(--warn)}.req{color:#a54a20}.photo{border:1px dashed #b8cec2;border-radius:10px;padding:12px;background:#f9fbf9}.preview{display:none;max-width:100%;max-height:200px;object-fit:contain;border-radius:8px;margin-top:10px;background:#e9efeb}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}button,.button{appearance:none;cursor:pointer;min-height:42px;border:1px solid #b8cec2;border-radius:8px;background:white;color:#205c46;padding:8px 13px;font-size:14px;font-weight:650;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}button:hover,.button:hover{background:#e9f3ed}button:disabled{cursor:not-allowed;opacity:.5}.primary{background:var(--green);border-color:var(--green);color:#fff}.primary:hover{background:#0d5037}.danger{color:#a23730;border-color:#e2c8c4}.gps{font-size:13px;overflow-wrap:anywhere;padding:8px 0 0}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:15px 0}.bar button{min-height:48px}.bar .primary{flex:1}.privacy{font-size:13px;margin-top:12px;color:#52665a}.privacy label{display:flex;align-items:flex-start;gap:9px}.privacy input{width:18px;height:18px;flex:none;accent-color:var(--green);margin-top:3px}.master summary{cursor:pointer;font-weight:700}.master .actions{margin:10px 0}.master a{color:var(--green)}.master p{margin:8px 0}#message{padding:10px 12px;border-radius:8px;background:#e6f2eb;color:#1c5b3d;display:none;white-space:pre-line}#message.error{background:#fff0e8;color:#8f3e12}footer{text-align:center;color:var(--muted);font-size:12px;margin-top:14px}.fileinfo{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.hide{display:none!important}@media(max-width:590px){main{padding:12px 10px 28px}header{padding:19px 16px;border-radius:12px}section,details.master,.privacy{padding:15px 13px}.fields{grid-template-columns:1fr;gap:13px}.bar button{flex:1 1 45%}.bar .primary{flex-basis:100%}.photo .actions button,.photo .actions .button{flex:1}.wide{grid-column:auto}}@media print{body{background:white}main{max-width:none;padding:0}details.master,.bar,button,.button,.privacy,footer{display:none!important}section{break-inside:avoid}header{background:white;color:black;border:1px solid #ccc}header small,header p{color:#333}}
 
@@ -127,7 +127,7 @@ main{max-width:1850px;min-width:0;}
 @media print{#agentForm.horizontal-tabs .checklist-scroll{overflow:visible;padding:0;}#agentForm.horizontal-tabs .checklist-columns{display:block!important;}#agentForm .horizontal-guide{display:none!important;}}
 
 
-/* v38: a horizontal step strip on phones, with full-width native input controls.
+/* v44: a horizontal step strip on phones, with full-width native input controls.
    No horizontally scrolling container around a focused input or native camera. */
 #mobileStepNav{display:none}
 #agentForm .step-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end;margin-top:18px;padding-top:13px;border-top:1px solid var(--line)}
@@ -156,6 +156,22 @@ main{max-width:1850px;min-width:0;}
 }
 @media print{#mobileStepNav,#agentForm .step-actions,#mandatoryToast{display:none!important}#agentForm.horizontal-tabs.step-navigation-ready .checklist-section{display:block!important}}
 
+
+/* v44: native photo chooser and independent front camera. */
+#shopSlot .photo-native-item input[type=file]{display:block!important;position:static!important;opacity:1!important;pointer-events:auto!important;touch-action:auto!important;min-height:54px!important;clip:auto!important;clip-path:none!important;transform:none!important;z-index:auto!important}
+#shopSlot .photo-native-item{position:static;overflow:visible;background:#fff}
+#shopSlot .camera-alternative{display:flex;flex-direction:column;align-items:stretch}
+#shopSlot #shopLive{min-height:54px;width:100%;touch-action:auto}
+#shopSlot #shopInfo.photo-attached{color:#126747;font-weight:750;background:#e6f2eb;padding:8px;border-radius:6px}
+#shopSlot #shopInfo.photo-failed{color:#a12620;font-weight:750;background:#fff0e8;padding:8px;border-radius:6px}
+
+#pinField .pin-success{color:#126747;font-weight:700;background:#e6f2eb;border-radius:7px;padding:8px}#pinField .pin-error{color:#b42318;font-weight:700;background:#fff0ed;border-radius:7px;padding:8px}#findPin[hidden]{display:none!important}#pincode{font-size:16px!important;touch-action:auto!important;pointer-events:auto!important}
+#pinChoices[hidden],#selectLocationFirst[hidden]{display:none!important}#pinChoices{font-size:16px;-webkit-appearance:menulist;appearance:auto;touch-action:auto}#locationMasterRetry{margin-top:8px}#locationMasterRetry[hidden]{display:none!important}
+[hidden]#cloudPanel,[hidden]#saveDetails{display:none!important;}
+/* V54: one visible agent identity field pair, outside the step-navigation interception. */
+#agentIdentityPanel{border:2px solid #a4c7b4;background:#fff}#agentIdentityPanel input{font-size:16px;min-height:48px;-webkit-user-select:text;user-select:text;touch-action:auto}#agentIdentityPanel input[readonly]{background:#f5f7f6;color:var(--ink);opacity:1;-webkit-text-fill-color:var(--ink)}#agentIdentityPanel input.matched,.agent-summary.matched{border-color:#16803c;background:#eaf6ee;color:#126747;font-weight:700;-webkit-text-fill-color:#126747}#agentIdentityPanel .unmatched{border-color:#b42318;background:#fff6f4}#agentIdentityPanel [hidden]{display:none!important}#agentLookupStatus{font-size:14px;font-weight:650}.agent-summary{padding:12px;border:1px solid var(--line);border-radius:8px;margin:0}
+
+#agentIdentityPanel #agentName{opacity:1!important;-webkit-text-fill-color:#17352e!important;color:#17352e!important;display:block!important;font-size:16px!important;min-height:48px!important;visibility:visible!important}#agentIdentityPanel #agentName.matched{background:#e5f4e9;color:#145b36!important;-webkit-text-fill-color:#145b36!important}#agentLookupStatus{padding:10px;border-radius:6px;background:#eef3ef;color:#17352e;font-weight:650;overflow-wrap:anywhere}#agentLookupStatus.agent-lookup-ok{background:#e5f4e9;color:#145b36}#agentLookupStatus.agent-lookup-bad{background:#fff0e8;color:#92281e}
 </style><script>
 function formatBankDisplay(value) {
     const acronyms = new Set(['SBI', 'HDFC', 'ICICI', 'IDBI', 'IDFC', 'DCB', 'CSB', 'RBL', 'UCO', 'HSBC', 'DBS', 'BNP', 'CTBC', 'UBS', 'AB', 'ESAF', 'NSDL', 'AU', 'TJSB', 'SVC', 'NKGSB', 'NBFC', 'HFC', 'MFI', 'HDB', 'LIC', 'L&T', 'IIFL', 'BWDA', 'LOLC', 'UAE', 'N.A.', 'N.A', 'AG', 'A.G.', 'B.S.C.', 'P.S.C.', 'PJSC', 'PLC', 'U.A.']);
@@ -170,27 +186,66 @@ window.addEventListener('error', function (e) {
         return;
     var status = document.getElementById('runtimeStatus');
     if (status && status.className.indexOf('ready') < 0) {
-        status.textContent = 'FORM NOT READY: an application script could not start. Open the approved HTTPS link in Safari or Chrome. Check JavaScript is enabled. Do not enter real KYC data until Form ready appears. Version v38.';
+        status.textContent = 'FORM NOT READY: an application script could not start. Open the approved HTTPS link in Safari or Chrome. Check JavaScript is enabled. Do not enter real KYC data until Form ready appears. Version v54.';
     }
 });
 </script></head><body><div id="mandatoryToast" role="alert" aria-live="assertive" aria-atomic="true" hidden></div><main>
-<header><small>RELIVE &nbsp; / &nbsp; AGENT ONBOARDING</small><h1>Relive Agent Check List</h1><p>Complete the details in the five sections below. All fields marked * are mandatory. Complete each mandatory field before continuing to the next field or section. | Android + Apple GPS | Shared All Details v38</p></header>
-<details class="mobile-note" id="mobileHelp"><summary>Android / iPhone instructions</summary><p><strong>Android:</strong> Open the approved private HTTPS form directly in Chrome, not a WhatsApp or file-manager preview. Turn on device Location and allow Chrome precise location and site permission. Use Check GPS access in Area of Operations if capture fails. After preparing an export, tap Save / Download or Share file.</p><p><strong>iPhone:</strong> Open the form in Safari from a trusted HTTPS website, not the WhatsApp, Mail or Files preview. Enable Location Services and Precise Location for Safari Websites. In Settings &gt; Apps &gt; Safari &gt; Location, choose Ask or Allow; for this site, use Safari Page Menu &gt; Website Settings &gt; Location. Tap Capture / retry GPS directly in the form. Open Area of Operations. Tap Take Selfie or its visible file control to request the native front camera. Choose Selfie opens the system photo picker. Use Live Front Camera starts a separate live preview. Capture photo requests the rear camera. If the device opens a chooser or the wrong camera, select Camera and switch to the front camera. Allow camera access when asked. Tap Share file and choose Save to Files, or tap Save / Download.</p><p>For reliable camera, GPS, encrypted saving and persistent storage on both devices, host the configured HTML at a stable address on an approved private HTTPS website. Use the same Safari/Chrome browser and address each time. In Safari, tap Share, then Add to Home Screen if you want a shortcut (open in Safari if the shortcut has separate storage). Avoid Private Browsing and clearing website data. Your agent name and code are obtained from your authorised cloud profile after signing in. Checklist data is uploaded to the approved central database only when Save is tapped. Cloud saving requires an internet connection. Keep this tab open until your file is saved.</p><div id="compatMessage" class="hint" role="status"></div></details>
-<p id="reliveBootDiagnostic" class="mobile-note" role="status">v38 browser check: JavaScript has not started. If this stays unchanged, open the hosted HTTPS page in Safari, not an attachment preview.</p><p id="browserMode" class="mobile-note" role="status">Open this form using the approved HTTPS link directly in Safari or Chrome. Attachment previews may not allow data entry or camera access.</p><p id="runtimeStatus" class="mobile-note" role="status">NOT READY: If this notice remains, scripts did not start. On iPhone, open the approved private HTTPS link in Safari, not an attachment or Files preview. Check Settings > Apps > Safari > Advanced > JavaScript. Do not enter or save KYC data until Form ready appears.</p><noscript><div class="mobile-note warn">JavaScript is required. Open the form from an HTTPS website in Chrome or Safari. File previews in messaging apps or the iPhone Files app may not run the form.</div></noscript><script>
+<header><small>RELIVE &nbsp; / &nbsp; AGENT ONBOARDING</small><h1>Relive Agent Check List</h1><p>Enter Agent Code once, then complete the four checklist sections below. All fields marked * are mandatory. Agents must complete mandatory fields in order. Administrators can use password-protected Admin Review to inspect any section directly. | Android + Apple GPS | Shared All Details v54</p></header>
+<details class="mobile-note" id="mobileHelp"><summary>Android / iPhone instructions</summary><p><strong>Android:</strong> Open the approved private HTTPS form directly in Chrome, not a WhatsApp or file-manager preview. Turn on device Location and allow Chrome precise location and site permission. Use Check GPS access in Area of Operations if capture fails. After preparing an export, tap Save / Download or Share file.</p><p><strong>iPhone:</strong> Open the form in Safari from a trusted HTTPS website, not the WhatsApp, Mail or Files preview. Enable Location Services and Precise Location for Safari Websites. In Settings &gt; Apps &gt; Safari &gt; Location, choose Ask or Allow; for this site, use Safari Page Menu &gt; Website Settings &gt; Location. Tap Capture / retry GPS directly in the form. Open Area of Operations. Tap Take Selfie or its visible file control to request the native front camera. Choose Selfie opens the system photo picker. Use Live Front Camera starts a separate live preview. Capture photo requests the rear camera. If the device opens a chooser or the wrong camera, select Camera and switch to the front camera. Allow camera access when asked. Tap Share file and choose Save to Files, or tap Save / Download.</p><p>For reliable camera, GPS, encrypted saving and persistent storage on both devices, host the configured HTML at a stable address on an approved private HTTPS website. Use the same Safari/Chrome browser and address each time. In Safari, tap Share, then Add to Home Screen if you want a shortcut (open in Safari if the shortcut has separate storage). Avoid Private Browsing and clearing website data. Enter your Agent Code to fill the matching name from the local Agent Master. No activation is needed for lookup. Central saving, if configured, requires an authenticated device and internet connection. Keep this tab open until your file is saved.</p><div id="compatMessage" class="hint" role="status"></div></details>
+<p id="reliveBootDiagnostic" class="mobile-note" role="status">v54 browser check: JavaScript has not started. If this stays unchanged, open the hosted HTTPS page in Safari, not an attachment preview.</p><p id="browserMode" class="mobile-note" role="status">Open this form using the approved HTTPS link directly in Safari or Chrome. Attachment previews may not allow data entry or camera access.</p><p id="runtimeStatus" class="mobile-note" role="status">NOT READY: If this notice remains, scripts did not start. On iPhone, open the approved private HTTPS link in Safari, not an attachment or Files preview. Check Settings > Apps > Safari > Advanced > JavaScript. Do not enter or save KYC data until Form ready appears.</p><noscript><div class="mobile-note warn">JavaScript is required. Open the form from an HTTPS website in Chrome or Safari. File previews in messaging apps or the iPhone Files app may not run the form.</div></noscript><script>
 (function(){
  var out=document.getElementById('reliveBootDiagnostic'),errorLine='';
  function context(){var framed=false;try{framed=window.top!==window.self;}catch(e){framed=true;}return (location.protocol==='https:'?'HTTPS':location.protocol==='file:'?'LOCAL FILE':location.protocol)+' / '+(framed?'embedded':'top-level')+' / '+(window.isSecureContext?'secure':'not secure');}
- function report(){var state=window.reliveAppStarted?'application initialized':document.readyState==='loading'?'loading application':'application did not finish';out.textContent='v38 browser check: '+context()+' / JavaScript running / '+state+(errorLine?' / script error at '+errorLine:'')+'. Camera permission is controlled by the device.';}
+ function report(){var state=window.reliveAppStarted?'application initialized':document.readyState==='loading'?'loading application':'application did not finish';out.textContent='v54 browser check: '+context()+' / JavaScript running / '+state+(errorLine?' / script error at '+errorLine:'')+'. Camera permission is controlled by the device.';}
  window.addEventListener('error',function(e){if(e&&e.lineno){errorLine=String(e.lineno)+':'+String(e.colno||0);report();}});
  window.addEventListener('unhandledrejection',function(){if(!window.reliveAppStarted){errorLine='startup promise';report();}});
  window.addEventListener('DOMContentLoaded',report);window.addEventListener('pageshow',report);window.reliveReportBoot=report;report();
 })();
 </script>
-<section id="cloudPanel" aria-label="Central All Details connection"><h2>Central All Details &mdash; Device Verification</h2><p class="hint">Connect this phone once with your registered Agent Code and a single-use activation code issued by your administrator. Agent Name comes from the registered Agent Master. No assigned email or account password is needed. After connection, Save uploads to the shared All Details database.</p><p id="cloudStatus" class="status warn" role="status" aria-live="polite">Checking central connection...</p><p id="cloudAccount" class="status"></p><div id="cloudLoginFields" class="fields" style="margin-top:10px"><div class="field"><label for="cloudAgentCode">Registered Agent Code / Administrator Code</label><input type="text" id="cloudAgentCode" maxlength="40" autocomplete="username" autocapitalize="characters" spellcheck="false" autocorrect="off" placeholder="ENTER REGISTERED CODE"></div><div class="field"><label for="cloudActivation">One-time activation code</label><input type="password" id="cloudActivation" maxlength="64" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" autocorrect="off" placeholder="PASTE ACTIVATION CODE"><p class="hint">Ask your administrator for a new code for each device. Codes expire after 30 minutes and work only once.</p></div><div class="actions wide"><button type="button" class="primary" id="cloudLogin" disabled>Verify &amp; Connect Device</button></div></div><div class="actions" style="margin-top:8px"><button type="button" id="cloudLogout" hidden>Disconnect device</button></div></section><section hidden id="mobileConfigPanel" aria-label="Mobile configuration status"><h2>Mobile configuration</h2><p id="embeddedConfigStatus" class="status warn" role="status">SAVE READY: 2 agents embedded. Encrypted saving is preconfigured; no agent password is required.</p><p id="localConfigStatus" class="hint" role="status">Browser recovery has not started. Open in Chrome or Safari, not an attachment preview.</p><div class="actions" id="mobileConfigActions"><button type="button" id="prepareMobileCopy" class="primary" disabled>Prepare mobile copy (administrator)</button></div><p id="mobileConfigHelp" class="hint">The two recovered employee records are included for automatic lookup. Agents can save without a password or initial All Details setup. The separate All Details administrator password is supplied outside this HTML. Existing browser configuration takes priority. Agent Master administration remains separate. New submissions are saved centrally.</p></section>
-<details class="master" id="master"><summary>Reference data setup</summary><p class="hint">Location dropdowns use a postal master. Load the online reference or import your approved CSV. Only the public reference file is requested online; form values are not sent.</p><div class="actions"><button type="button" id="loadLocations">Load India postal directory</button><button type="button" data-picker="locationFile">Import location CSV</button><input type="file" id="locationFile" accept=".csv,.txt,text/csv"><button type="button" id="locationTemplate">CSV template</button></div><p id="locationStatus" class="status" role="status">Postal directory loads automatically after state selection. You can also find a PIN, import a CSV, or use manual entries.</p><p class="hint">Location columns: STATE, DISTRICT, TALUKA, CITY, PINCODE. India Post and LGD header aliases are accepted. <a href="https://data.gov.in/resource/local-government-directory-lgd-villages-pin-codes" target="_blank" rel="noopener noreferrer">Official village/PIN reference</a>.</p><div class="actions"><button type="button" data-picker="bankFile">Import bank/NBFC/MFI CSV</button><input type="file" id="bankFile" accept=".csv,.txt,text/csv"><button type="button" id="bankTemplate">CSV template</button></div><p id="bankStatus" class="status">Starter bank list includes all requested types, plus NBFC/MFI categories. Co-operative and other names are not exhaustive. Import your approved list for full coverage.</p><p class="hint">Bank CSV columns: BANK TYPE, BANK NAME. Existing starter names are retained. Bank type is required for new names. Sources: <a href="https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3657" target="_blank" rel="noopener noreferrer">RBI banks</a>, <a href="https://www.rbi.org.in/scripts/bs_nbfclist.aspx" target="_blank" rel="noopener noreferrer">RBI NBFC register</a>, <a href="https://mfinindia.org/members" target="_blank" rel="noopener noreferrer">MFIN members</a>.</p><div class="actions"><button type="button" data-picker="branchFile">Import branch / IFSC CSV</button><input type="file" id="branchFile" accept=".csv,.txt,text/csv"><button type="button" id="branchTemplate">Branch CSV template</button></div><p id="branchStatus" class="status">Import the full IFSC.csv directly (BANK, BRANCH, IFSC, CITY, DISTRICT, STATE), or an approved CSV with BANK NAME, BRANCH, IFSC. Save HTML with master in Bank Details to distribute an offline copy.</p><div class="actions"><button type="button" data-picker="accountFile">Import approved account / IFSC CSV</button><input type="file" id="accountFile" accept=".csv,.txt,text/csv"><button type="button" id="accountTemplate">Account CSV template</button><button type="button" id="clearAccountMaster">Remove account master</button></div><p id="accountStatus" class="status">No account master loaded. Columns: BANK NAME, ACCOUNT NUMBER, IFSC; optional BRANCH. Import only an authorised master. Account data stays in this tab; it is never sent to an external lookup.</p></details>
+<details id="cloudPanel" class="master" hidden aria-label="Optional central All Details connection"><summary>Central database connection (only for shared saving)</summary><p class="hint">Agent Code lookup works independently of this connection. Open this section only when connecting an authorised device to the configured central database. Shared saving still requires server authentication.</p><p id="cloudStatus" class="status warn" role="status" aria-live="polite">Checking central connection...</p><p id="cloudAccount" class="status"></p><div class="actions"><button type="button" id="cloudReconnect" hidden>Retry device connection</button></div><div id="cloudLoginFields" class="fields" style="margin-top:10px"><div class="field"><label for="cloudAgentCode">Registered Agent Code / Administrator Code</label><input type="text" id="cloudAgentCode" maxlength="40" autocomplete="username" autocapitalize="characters" spellcheck="false" autocorrect="off" placeholder="ENTER REGISTERED CODE"></div><div class="field"><label for="cloudActivation">One-time activation code</label><input type="password" id="cloudActivation" maxlength="64" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" autocorrect="off" placeholder="PASTE ACTIVATION CODE"><p class="hint">Ask your administrator for a new code for each device. Codes expire after 30 minutes and work only once.</p></div><div class="actions wide"><button type="button" class="primary" id="cloudLogin" disabled>Verify &amp; Connect Device</button></div></div><div class="actions" style="margin-top:8px"><button type="button" id="cloudLogout" hidden>Disconnect device</button></div></details><section hidden id="mobileConfigPanel" aria-label="Mobile configuration status"><h2>Mobile configuration</h2><p id="embeddedConfigStatus" class="status warn" role="status">234 employee/agent records are embedded for offline code-to-name lookup. Shared saving requires a configured central database.</p><p id="localConfigStatus" class="hint" role="status">Browser recovery has not started. Open in Chrome or Safari, not an attachment preview.</p><div class="actions" id="mobileConfigActions"><button type="button" id="prepareMobileCopy" class="primary" disabled>Prepare mobile copy (administrator)</button></div><p id="mobileConfigHelp" class="hint">The existing two agent records and 232 employee records are included for automatic lookup. Share this configured HTML only with authorised staff; lookup does not grant central access or authorise KYC collection. Agents can save without a password or initial All Details setup. The separate All Details administrator password is supplied outside this HTML. Existing browser configuration takes priority. Agent Master administration remains separate. Shared saving is available only when the central database is configured and connected.</p></section>
+<details class="master" id="master"><summary>Reference data setup</summary><p class="hint">PIN lookup checks the bundled or saved public PIN master first, then the website PIN service and public postal services. Import an approved public all-India CSV here once on a computer, then download an HTML with that master embedded for use on every phone. A browser-only import does not transfer to other devices. Only the six-digit PIN is sent to postal services; no name, KYC or bank details are sent.</p><div class="actions"><button type="button" id="loadLocations">Load India postal directory</button><button type="button" data-picker="locationFile">Import location CSV</button><input type="file" id="locationFile" accept=".csv,.txt,text/csv"><button type="button" id="locationTemplate">CSV template</button><button type="button" id="pinMasterDownload" disabled>Download HTML with offline PIN master</button></div><p id="pinCoverage" class="hint" role="status" aria-live="polite">Checking bundled PIN coverage...</p><p class="hint">Public master only: do not import customer or employee details. <a href="https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month" target="_blank" rel="noopener noreferrer">Download official All India Pincode Directory</a>. The offline export keeps this file's existing embedded configuration; it does not include any new customer entries or browser-only agent settings.</p><p id="locationStatus" class="status" role="status">Postal directory loads automatically after State selection. Select a locality to auto-fill PIN, or enter PIN to fill State and District.</p><p class="hint">Location columns: STATE, DISTRICT, TALUKA, CITY, PINCODE. India Post and LGD header aliases are accepted. <a href="https://data.gov.in/resource/local-government-directory-lgd-villages-pin-codes" target="_blank" rel="noopener noreferrer">Official village/PIN reference</a>.</p><div class="actions"><button type="button" data-picker="bankFile">Import bank/NBFC/MFI CSV</button><input type="file" id="bankFile" accept=".csv,.txt,text/csv"><button type="button" id="bankTemplate">CSV template</button></div><p id="bankStatus" class="status">Starter bank list includes all requested types, plus NBFC/MFI categories. Co-operative and other names are not exhaustive. Import your approved list for full coverage.</p><p class="hint">Bank CSV columns: BANK TYPE, BANK NAME. Existing starter names are retained. Bank type is required for new names. Sources: <a href="https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3657" target="_blank" rel="noopener noreferrer">RBI banks</a>, <a href="https://www.rbi.org.in/scripts/bs_nbfclist.aspx" target="_blank" rel="noopener noreferrer">RBI NBFC register</a>, <a href="https://mfinindia.org/members" target="_blank" rel="noopener noreferrer">MFIN members</a>.</p><div class="actions"><button type="button" data-picker="branchFile">Import branch / IFSC CSV</button><input type="file" id="branchFile" accept=".csv,.txt,text/csv"><button type="button" id="branchTemplate">Branch CSV template</button></div><p id="branchStatus" class="status">Import the full IFSC.csv directly (BANK, BRANCH, IFSC, CITY, DISTRICT, STATE), or an approved CSV with BANK NAME, BRANCH, IFSC. Save HTML with master in Bank Details to distribute an offline copy.</p><div class="actions"><button type="button" data-picker="accountFile">Import approved account / IFSC CSV</button><input type="file" id="accountFile" accept=".csv,.txt,text/csv"><button type="button" id="accountTemplate">Account CSV template</button><button type="button" id="clearAccountMaster">Remove account master</button></div><p id="accountStatus" class="status">No account master loaded. Columns: BANK NAME, ACCOUNT NUMBER, IFSC; optional BRANCH. Import only an authorised master. Account data stays in this tab; it is never sent to an external lookup.</p></details>
+<section id="agentIdentityPanel" aria-label="Agent Details"><h2><span>ID</span>Agent Details</h2><p class="hint">Type your registered Agent Code. The Agent Name fills automatically while you type. No activation code, password, dropdown or internet is needed for the local lookup.</p><div class="fields">
+<div class="field"><label for="agentCode">Agent Code <span class="req">*</span></label><input id="agentCode" form="agentForm" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" inputmode="text" required placeholder="ENTER AGENT CODE" autocapitalize="characters" spellcheck="false" autocorrect="off" aria-describedby="agentLookupStatus"></div>
+<div class="field"><label for="agentName">Agent Name <span class="req">*</span></label><input id="agentName" form="agentForm" type="text" readonly required placeholder="AUTO-FILLED FROM AGENT MASTER" aria-describedby="agentLookupStatus"></div>
+<p id="agentLookupStatus" class="hint wide" role="status" aria-live="polite">Enter your Agent Code. Agent Name fills automatically from the Agent Master. No activation code, email or password is required for lookup.</p><div class="actions wide"><button type="button" id="agentRetry">Retry Agent Lookup</button><button type="button" id="agentForget" hidden>Clear saved Agent Code</button></div><p id="agentDirectoryStatus" class="hint wide" role="status" aria-live="polite">Loading saved agent directory...</p>
+</div><p class="hint">Version V54 | Enter Agent Code only once. Agent Name fills automatically. New Entry keeps these details, and both are included in the Excel/ZIP export.</p><noscript><p class="mandatory-error">JavaScript is disabled. Open the approved HTTPS link directly in Safari or Chrome to use automatic lookup.</p></noscript></section>
+<section id="adminReviewPanel" aria-label="Administrator review"><h2>Administrator Review</h2><div class="actions"><button type="button" id="adminReviewToggle" disabled>Admin Review / Unlock</button></div><p id="adminReviewStatus" class="hint" role="status" aria-live="polite">Agent mode: mandatory fields must be completed in order. Unlock with the Agent Master administrator password to inspect any field directly.</p></section>
+<script id="embeddedAgentMaster" type="application/json">{"version":1,"id":"","revision":0,"salt":"","hash":"","rows":[["CNTR0027","SHAHBAZ KHAN"],["CNTR0070","SHIVAM CHAUHAN"],["CNTR0071","SONI JAISWAL"],["CNTR0077","KOMAL KASURDE"],["CNTR0086","ARSHI SAYYED"],["CNTR0090","SRADDHA MASKAR"],["CNTR0108","MOHD AASIF SIDDIQUE"],["CNTR0114","UJJWALA YAMKAR"],["CNTR0118","MADHURI RATHOD"],["CNTR0123","SHWETA BHOSALE"],["CNTR0129","DIVYA RAVNANG"],["CNTR0131","AKSHAY JADHAV"],["CNTR0152","SIDDHODHAN SARKALE"],["CNTR0158","ALTAF KHAN"],["CNTR0165","SHUBHAM BIDKAR"],["CNTR0166","RUTIK UMBARKAR"],["CNTR0179","BHUMI CHAUDHARI"],["CNTR0181","SUNNY SINGH"],["CNTR0185","ANKITA PATIL"],["CNTR0201","MOHAMMED TAUSEEF ANSARI"],["CNTR0205","AJAY BAKADE"],["CNTR0213","DHAMMAPAL SHINDE"],["CNTR0216","PRANISH YADAV"],["CNTR0218","KRUTIKA CHAVAN"],["CNTR0225","SUMIT KADAM"],["CNTR0244","ANISH PAWAR"],["CNTR0245","ANKIT SHRIVASTAV"],["CNTR0255","OMKAR KESKAR"],["CNTR0258","PRANAY PANDIT"],["CNTR0259","SHARDUL KHEDEKAR"],["CNTR0260","ADNAN SHAIKH"],["CNTR0262","GANESH JAUNJAL"],["CNTR0280","NITESH AMBONKAR"],["CNTR0288","SWATI RAMISHTE"],["CNTR0294","ROHIT RAUT"],["CNTR0295","AKSHAY WAGHMARE"],["CNTR0300","SACHIN SAKPAL"],["CNTR0302","SNEHA RATHOD"],["CNTR0307","SANIYA MUJAWAR"],["CNTR0310","MAYURI SHINDE"],["CNTR0342","B. SIBANI ."],["CNTR0347","ANIKESH PATIL"],["CNTR0350","ARAVINDHIRAN NADAR"],["CNTR0364","GUDDU THAKUR"],["CNTR0374","ASIF ANSARI"],["CNTR0375","SHAWEZ AHMAD SIDDIQUI"],["CNTR0383","NIKHIL KUMBHAR"],["CNTR0393","SANDEEP YADAV"],["CNTR0423","MAMTA KUMARI"],["CNTR0427","AMAN KUMAR"],["CNTR0432","EKTA UPADHYAY"],["CNTR0434","RASIK CHORAT"],["CNTR0436","ASHISH KHANDAGALE"],["CNTR0437","UDAY GAUTAM"],["CNTR0442","MANTASHA MALLICK"],["CNTR0445","ZOHRA SHAIKH"],["CNTR0446","AKSHAY KAMTHE"],["CNTR0458","RAJNEESH KANOJIYA"],["CNTR0465","SAIYED AHMED ALI"],["CNTR0471","MOHAMMAD SHAMEEM"],["CNTR0474","PARSHURAM GUNAKI"],["CNTR0477","DINESH ISAPURE"],["CNTR0481","PRAFUL BAMB"],["CNTR0484","SOMNATH GAIKWAD"],["CNTR0487","YOGESH SUTAR"],["CNTR0505","SAPNA SINGH"],["CNTR0506","ABDUL SALAM SHAIKH"],["CNTR0507","KHUSHI GUNJAL"],["CNTR0515","SONIYA RANI"],["CNTR0517","REVATA SHIRSAT"],["CNTR0520","ABDUL RAHIM KHINDIMANI"],["CNTR0522","PRITI MHATRE"],["CNTR0525","ADESH SAKPAL"],["CNTR0526","ZOHER SAYYED"],["CNTR0530","RUPALI RANAVARE"],["CNTR0533","RADHIKA AMBURE"],["CNTR0535","SURESH YADAV"],["CNTR0536","MD SOFIYAN KHAN"],["CNTR0545","NARAYAN WARANG"],["CNTR0546","SUBHASH VISHWAKARMA"],["CNTR0547","BABU DHOTRE"],["CNTR0549","RUSHIKESH MAKODE"],["CNTR0550","RUSHIKESH AMBAVALE"],["CNTR0556","SATISH JADHAV"],["CNTR0558","TUSHAR NAIR"],["CNTR0559","GARGIE THANEKAR"],["CNTR0560","ADITYA JADHAV"],["CNTR0561","AJAY SHINDE"],["CNTR0564","MOHAMMAD ALI SAYYED"],["CNTR0565","AJIT MUDALIAR"],["CNTR0566","MOHD KAIF MOHD JAMEEL"],["CNTR0575","SONALI NAIK"],["CNTR0576","SADIYA MOHAMMED SAYED"],["CNTR0579","NILESH KAMBIRE"],["CNTR0580","GANESH NANDOSKAR"],["CNTR0586","ANKUSH RANGU"],["CNTR0587","AJAY BALASAHEB SASANE"],["CNTR0588","RAHUL KAMBLE"],["CNTR0590","ANAMTA KHAN"],["CNTR0592","SHADAB TAMBOLI"],["CNTR0593","DHANSHREE ROKADE"],["CNTR0599","KISAN KOLAMBE"],["CNTR0603","ROHINI GUPTA"],["CNTR0608","PRIYANKA PATIL"],["CNTR0609","SNEHA JADHAV"],["CNTR0610","PRIYANKA DHAVALE"],["CNTR0611","RITESH NAVGHANE"],["CNTR0612","SHUBHAM JOGDANKAR"],["CNTR0613","SAHIL SHAIKH"],["CNTR0617","ROSHNI SALUNKHE"],["CNTR0620","TAUSIF SHAIKH"],["CNTR0621","SUMIT KHARAT"],["CNTR0623","PRANALI CHIKANE"],["CNTR0627","JAGDISH CHAUHAN"],["CNTR0630","AFREEN KHAN"],["CNTR0631","BHAGYASHREE MORE"],["CNTR0632","NIRJALA SALUNKHE"],["CNTR0633","SHITAL VERMA"],["CNTR0637","MD SHAHID ANSARI"],["CNTR0638","ABDUL SHAIKH"],["CNTR0641","HIMANSHU GUPTA"],["CNTR0642","KAJAL SAKET"],["CNTR0643","MANSI JAISWAL"],["CNTR0644","SWATI WAGHMARE"],["CNTR0646","SADIYA SHAIKH"],["CNTR0651","MUSKAN SHAIKH"],["CNTR0653","SAYALI ANKUSH"],["CNTR0655","MOHD FAZAL ANSARI"],["CNTR0657","AKASH YADAV"],["CNTR0661","KRUSHNA SHID"],["CNTR0662","SHRIYANKA PRAJAPATI"],["CNTR0667","PRAJWAL BAGUL"],["CNTR0668","CHANDNI SHAIKH"],["CNTR0669","HARSHALI BHOSALE"],["CNTR0672","MANOJ BHUMKAR"],["CNTR0674","AFSAR ANSARI"],["CNTR0680","RUSHIKESH JADHAV"],["CNTR0683","PRAGATI CHAVAN"],["CNTR0684","ADITI PATTEBAHADUR"],["CNTR0685","ANUSHKA SHEDGE"],["CNTR0686","ASMITA SHIGVAN"],["CNTR0688","ANISHA DANDKAR"],["CNTR0691","YASH MORE"],["CNTR0692","ABDULLAH SULTAN"],["CNTR0695","MD ALI"],["CNTR0697","ABDUL MANNAN"],["CNTR0701","SONU JHA"],["CNTR0702","AAKASH VALMIKI"],["CNTR0707","ANCHAL RAJAK"],["CNTR0708","ZUBIYA SHAIKH"],["CNTR0709","SHAIKH MASIRA"],["CNTR0710","SHEHNAZ SHAIKH"],["CNTR0712","RISHAV SHRIVATSAVA"],["CNTR0716","NAGMA KHAN"],["CNTR0717","SALMAN KHAN"],["CNTR0720","SHAHNAZ KHATOON"],["CNTR0721","ISMAIL SHAIKH"],["CNTR0725","RUMI KHAN"],["CNTR0727","ALTAMASH MUJAWAR"],["CNTR0728","ALIASGAR SHAIKH"],["CNTR0730","KIRTI KADAM"],["CNTR0734","YASER SHAIKH"],["CNTR0736","SAIF ANSARI"],["CNTR0742","SAMIKSHA PATIL"],["CNTR0746","KAPIL GHAG"],["CNTR0748","ADITYA LANJEKAR"],["CNTR0752","SUNITA RAJBHAR"],["CNTR0757","SHILPA KONDHALKAR"],["CNTR0758","NIKITA SHIRKE"],["CNTR0759","SWARA KUDEKAR"],["CNTR0760","SAMATA KADAM"],["CNTR0761","SRINIVASAN PANDIYAN"],["CNTR0762","ASHISH YADAV"],["CNTR0763","SHIVRAJ KATTIMANI"],["CNTR0764","SONALI KORBAN"],["CNTR0766","RAHUL UGHADE"],["CNTR0767","MOHAMMAD SHAIKH"],["CNTR0768","MUKABIR SHAIKH"],["CNTR0774","NUZHAT SHAIKH"],["CNTR0775","RAJ PANDEY"],["CNTR0777","PRANAYA GHANSARAWAD"],["CNTR0778","SHRAVANI JADHAV"],["CNTR0780","ROMIE SHAIKH"],["CNTR0782","NASIR PATHAN"],["CNTR0783","MOHAMMAD SHAIKH"],["CNTR0784","NAGESH RAMESH"],["CNTR0785","VINAY KHANDERAO"],["CNTR0787","RAHUL SADAMATE"],["CNTR0788","AKASH BONAGIRI"],["CNTR0789","ANSHIKA SAROJ"],["MTL0118","SHUBHAM MASKE"],["MTL0149","ADARSH BHORE"],["MTL0201","AMIT SALUNKHE"],["MTL0216","DARSHAN KADAM"],["MTL0222","HARSHADHA PAWAR"],["MTL0237","PRIYANKA PANDHARE"],["MTL0290","SHAHBAZ NAZEER"],["MTL0300","ASMA PAKHAD"],["MTL0301","SUNIL INGOLE"],["MTL0302","RADHIKA GOUD"],["MTL0303","NANDANI RAJAK"],["MTL0307","KAJAL PRASAD"],["MTL0310","RAJANI KUMARI MAURYA"],["MTL0312","PRATHMESH ADAVALE"],["MTL0318","VAIBHAV NALAVADE"],["MTL0319","SAMPAT SALVE"],["MTL0323","AKASH HIVALE"],["MTL0326","GAURI AYARE"],["MTL0327","PRASHIK DABHADE"],["MTL0329","AMIRUL ISLAM"],["MTL0334","VIKAS PARAB"],["MTL0335","DIBYAJYOTI KASHYAP"],["MTL0337","SANKET SAWANT"],["MTL0339","RUTIK CHAUDHARI"],["MTL0341","UMESH SALUNKHE"],["MTL0350","GIRISH BHARDA"],["MTL0352","AHILYA FAND"],["MTL0356","ROHIT SARKAR"],["TICG011","AKSHADA DOKE"],["TICG031","MUDASSAR SHAIKH"],["TICG033","JEROME RAJESH"],["TICG038","KRUTIKA ARUNDUTHOYAR"],["TICG042","DAULAT RAVI TUPERE"],["TICG045","PRATIKSHA SATVE"],["UJ0001","ARVIND SINGH"],["UJ0010","SARVESH TIWARI"],["UJ0018","ROHIT DWIVEDI"],["UJ0021","RAJESH PRAJAPATI"],["UJ0027","RAHUL GUPTA"],["UJ0032","KAUSAL MISHRA"],["UJ0052","SANDEEP KUMAR"],["UJ0053","VINAY MISHRA"],["UJ0054","BALVANT SINGH"],["UJ0055","SHIVENDRA PANDEY"]]}</script>
+<script>
+/* V54: the offline standalone lookup, shared by the entire checklist. */
+(function(){
+ var c=document.getElementById('agentCode'), n=document.getElementById('agentName'), m=document.getElementById('agentLookupStatus'), j=document.getElementById('agentDirectoryStatus');
+ var agents=Object.create(null), count=0, resolver=null, changeHook=null, beforeHook=null, lastCode=null, lastName=null, composing=false;
+ function normalize(v){var k=String(v==null?'':v);if(typeof k.normalize==='function')k=k.normalize('NFKC');return k.toUpperCase().replace(/[\s\u00ad\u034f\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g,'');}
+ try{var rows=JSON.parse(document.getElementById('embeddedAgentMaster').textContent).rows;for(var i=0;i<rows.length;i++){var r=rows[i], k=normalize(r[0]);if(/^[A-Z0-9]{1,40}$/.test(k)&&typeof r[1]==='string'&&r[1].trim()){if(!Object.prototype.hasOwnProperty.call(agents,k))count++;agents[k]=r[1];}}}catch(e){}
+ function getName(k){var cp=window.reliveCloudProfile;if(cp&&cp.role==='agent')return k===normalize(cp.agent_code)?String(cp.agent_name||''):'';if(resolver){try{var value=resolver(k);if(typeof value==='string'&&value)return value;}catch(e){/* Embedded lookup remains available while the main app initializes. */}}return Object.prototype.hasOwnProperty.call(agents,k)?agents[k]:'';}
+ function lookup(){
+   var k=normalize(c.value),value=getName(k),changed=c.value!==lastCode||value!==lastName||n.value!==value;
+   if(n.value!==value)n.value=value;
+   var message=value?'MATCH FOUND: '+value:k?'Agent Code not found: '+k+'. If this code is correct, ask your administrator to update the Agent Master. An activation code is not needed for name lookup.':'Enter your registered Agent Code.';
+   if(m.textContent!==message)m.textContent=message;
+   m.classList.toggle('agent-lookup-ok',!!value);m.classList.toggle('agent-lookup-bad',!!k&&!value);
+   n.classList.toggle('matched',!!value);c.classList.toggle('unmatched',!!k&&!value);
+   c.setAttribute('aria-invalid',String(!!k&&!value));if(c.setCustomValidity)c.setCustomValidity(k&&!value?'Agent Code is not registered.':'');
+   lastCode=c.value;lastName=value;
+   if(changed&&changeHook){try{changeHook(k,value);}catch(e){/* UI lookup is complete even if a secondary save/UI routine fails. */}}
+   return !!value;
+ }
+ function userLookup(){if(composing)return;if(beforeHook){try{beforeHook();}catch(e){}}lookup();}
+ var events=['input','keyup','change','blur','compositionend'];for(var i=0;i<events.length;i++)c.addEventListener(events[i],function(e){if(e.type==='compositionend')composing=false;userLookup();},false);
+ c.addEventListener('compositionstart',function(){composing=true;});
+ c.addEventListener('paste',function(){setTimeout(userLookup,0);});
+ c.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.isComposing){e.preventDefault();userLookup();}});
+ window.addEventListener('pageshow',lookup,false);document.addEventListener('DOMContentLoaded',lookup,false);
+ setInterval(function(){if(!composing&&(c.value!==lastCode||n.value!==lastName)){if(c.value!==lastCode&&!c.readOnly)userLookup();else lookup();}},200);
+ window.reliveAgentLookup={lookup:lookup,normalize:normalize,getName:getName,connect:function(fn,before,after){resolver=fn;beforeHook=before;changeHook=after;return lookup();}};
+ document.getElementById('agentRetry').addEventListener('click',lookup,false);
+ lookup();j.textContent='Agent lookup ready (V54) - '+count+' registered agent(s) in this HTML. No internet required.';
+})();
+</script>
 <form id="agentForm" class="horizontal-tabs" autocomplete="off" novalidate>
-<div class="layout-tools"><p class="hint">Complete the mandatory fields in order. Use Next or tap a section tab; missing or invalid details will be highlighted in red and progression will stop. You can return to earlier fields at any time. <span class="horizontal-guide">Swipe the section tabs left or right on your phone; the selected section opens at full width.</span></p><button type="button" id="toggleChecklistLayout" aria-pressed="false">Switch to full-width sections</button></div>
-<nav id="mobileStepNav" aria-label="Checklist steps"><button type="button" data-step-to="0" aria-controls="checklistSection01Content">01 Basic Information</button><button type="button" data-step-to="1" aria-controls="checklistSection02Content">02 Area of Operations</button><button type="button" data-step-to="2" aria-controls="checklistSection03Content">03 User KYC</button><button type="button" data-step-to="3" aria-controls="checklistSection04Content">04 Bank Details</button><button type="button" data-step-to="4" aria-controls="agentDetailsContent">05 Agent Details</button></nav>
+<div class="layout-tools"><p class="hint">Agents: complete the mandatory fields in order. Use Next or tap a section tab; missing or invalid details will be highlighted in red and progression will stop. You can return to earlier fields at any time. <span class="horizontal-guide">Swipe the section tabs left or right on your phone; the selected section opens at full width.</span></p><button type="button" id="toggleChecklistLayout" aria-pressed="false">Switch to full-width sections</button></div>
+<nav id="mobileStepNav" aria-label="Checklist steps"><button type="button" data-step-to="0" aria-controls="checklistSection01Content">01 Basic Information</button><button type="button" data-step-to="1" aria-controls="checklistSection02Content">02 Area of Operations</button><button type="button" data-step-to="2" aria-controls="checklistSection03Content">03 User KYC</button><button type="button" data-step-to="3" aria-controls="checklistSection04Content">04 Bank Details</button></nav>
 <div class="checklist-scroll" id="checklistScroll" role="region" aria-label="Checklist main sections, horizontal scrolling available"><div class="checklist-columns">
 <details class="checklist-section" id="checklistSection01"><summary class="section-tab"><span class="section-number">01</span>Basic Information</summary><div class="section-content" id="checklistSection01Content"><div class="fields">
 <div class="field wide" id="dateField">
@@ -281,15 +336,15 @@ window.addEventListener('error', function (e) {
 <div class="field"><label for="whatsapp">WhatsApp No. <span class="req" aria-hidden="true">*</span></label><input id="whatsapp" type="tel" inputmode="numeric" data-clean="digits" maxlength="10" pattern="[0-9]{10}" title="Enter exactly 10 digits" placeholder="10 DIGITS" required></div>
 <div class="field wide"><label for="email">Email ID <span class="req" aria-hidden="true">*</span></label><input id="email" type="email" inputmode="email" placeholder="name@example.com" spellcheck="false" required></div>
 </div><div class="step-actions"><button type="button" class="primary" data-step-to="1">Next: Area of Operations</button></div></div></details>
-<details class="checklist-section" id="checklistSection02"><summary class="section-tab"><span class="section-number">02</span>Area of Operations</summary><div class="section-content" id="checklistSection02Content"><p class="hint" id="areaStatus" role="status">Select a state to load the postal directory. Manual entries are available if the location is missing.</p><div class="fields">
-<div class="field wide"><label for="lookupPin">Find location by PIN (optional)</label><div class="lookup-row"><input id="lookupPin" inputmode="numeric" maxlength="6" data-clean="digits" placeholder="6-DIGIT PIN"><button type="button" id="findPin">Find location</button></div><p class="hint" id="lookupStatus">Use the dropdowns below, or look up a PIN online. Only the entered PIN is sent to a public postal directory.</p></div><div class="field"><label for="state">State <span class="req" aria-hidden="true">*</span></label><select id="state" required><option value="">SELECT STATE</option></select></div>
+<details class="checklist-section" id="checklistSection02"><summary class="section-tab"><span class="section-number">02</span>Area of Operations</summary><div class="section-content" id="checklistSection02Content"><p class="hint" id="areaStatus" role="status">Enter a PIN to fill State and District, OR select State, District, Taluka and City / Village to fill the PIN automatically. Both methods are supported. If there are several matching PIN codes, choose the correct one.</p><div class="fields">
+<div class="field wide" id="pinField"><label for="pincode">Pincode <span class="req" aria-hidden="true">*</span></label><input id="pincode" type="text" inputmode="numeric" autocomplete="postal-code" data-clean="digits" maxlength="6" pattern="[1-9][0-9]{5}" title="Enter a valid six-digit PIN" placeholder="ENTER 6-DIGIT PIN" required aria-describedby="lookupStatus"><select id="pinChoices" hidden disabled aria-label="Select matching PIN code" style="margin-top:7px"><option value="">SELECT PIN CODE</option></select><p class="hint" id="lookupStatus" role="status" aria-live="polite">Enter a six-digit PIN, or select the location below to auto-fill the PIN.</p><p class="hint" id="pinOfflineHint">Checking offline PIN master...</p><div class="actions" style="margin-top:7px"><button type="button" id="findPin" hidden>Retry PIN lookup</button><button type="button" id="selectLocationFirst" hidden>Clear PIN / change location</button></div></div><div class="field"><label for="state">State <span class="req" aria-hidden="true">*</span></label><select id="state" required><option value="">SELECT STATE</option></select></div>
 <div class="field"><label for="district">District <span class="req" aria-hidden="true">*</span></label><select id="district" disabled required><option value="">SELECT DISTRICT</option></select><input id="districtManual" class="manual-entry" data-clean="upper" placeholder="ENTER DISTRICT" aria-label="Enter DISTRICT manually" hidden></div>
 <div class="field"><label for="taluka">Taluka <span class="req" aria-hidden="true">*</span></label><select id="taluka" disabled required><option value="">SELECT TALUKA</option></select><input id="talukaManual" class="manual-entry" data-clean="upper" placeholder="ENTER TALUKA" aria-label="Enter TALUKA manually" hidden></div>
 <div class="field"><label for="city">City / Village <span class="req" aria-hidden="true">*</span></label><select id="city" disabled required><option value="">SELECT CITY / VILLAGE</option></select><input id="cityManual" class="manual-entry" data-clean="upper" placeholder="ENTER CITY / VILLAGE" aria-label="Enter CITY / VILLAGE manually" hidden></div>
-<div class="field"><label for="pincode">Pincode <span class="req" aria-hidden="true">*</span></label><input id="pincode" inputmode="numeric" data-clean="digits" maxlength="6" pattern="[1-9][0-9]{5}" placeholder="6-DIGIT PIN" required><select id="pinChoices" class="hide" aria-label="Select matching pincode"></select><p class="hint" id="pinHint">Automatically filled from selected city/village.</p></div>
+
 <div class="field wide"><label for="address">Full Address <span class="req" aria-hidden="true">*</span></label><textarea id="address" data-clean="upper" placeholder="FULL ADDRESS" required></textarea></div>
 <div class="field wide"><label for="shopAddress">Shop Address <span class="req" aria-hidden="true">*</span></label><textarea id="shopAddress" data-clean="upper" placeholder="SHOP ADDRESS" required></textarea></div>
-<div class="wide" id="shopSlot"><div class="photo"><div class="label">Shop Selfie <span class="req" aria-hidden="true">*</span></div><div class="photo-native-grid"><div class="photo-native-item"><label for="shopCamera" id="shopTakeSelfie" class="native-action">Take Selfie</label><input id="shopCamera" type="file" accept="image/*" capture="user" aria-label="Take Selfie"></div><div class="photo-native-item"><label for="shopUpload" class="native-action">Choose Selfie</label><input id="shopUpload" type="file" accept="image/*" aria-label="Choose Selfie"></div></div><div class="camera-alternative"><button type="button" class="primary" id="shopLive" disabled>Use Live Front Camera</button><button type="button" class="danger" id="shopDelete" disabled>Delete</button></div><p id="photoRuntimeStatus" class="photo-runtime" role="status">Tap the actual file chooser below Take Selfie to request the front camera. Tap the chooser below Choose Selfie for the photo library. Use Live Front Camera is an alternative on HTTPS. If the phone opens the rear camera, switch to the front camera on the device.</p><img class="preview" id="shopPreview" alt="Shop Selfie preview"><div class="fileinfo" id="shopInfo" role="status" aria-live="polite">No photo selected.</div></div></div><div class="field wide gps-field"><div class="label">GPS Location <span class="req" aria-hidden="true">*</span></div><div class="fields"><div class="field"><label for="latitude">Latitude <span class="req" aria-hidden="true">*</span></label><input id="latitude" readonly placeholder="LATITUDE" required></div><div class="field"><label for="longitude">Longitude <span class="req" aria-hidden="true">*</span></label><input id="longitude" readonly placeholder="LONGITUDE" required></div></div><div class="actions"><button type="button" id="gpsButton" class="primary">Capture / retry GPS</button><button type="button" id="gpsCheck">Check GPS access</button><button type="button" id="clearGPS" class="danger">Clear GPS</button></div><p id="gpsStatus" class="status" role="status" aria-live="polite">Tap Capture / retry GPS to request your location. GPS is also requested when a shop selfie is attached. On iPhone/iPad, tap Capture / retry GPS if the camera picker does not allow the automatic request.</p><p id="gpsAccessStatus" class="hint" role="status" aria-live="polite"></p><details id="gpsHelp" style="margin-top:10px"><summary>GPS not working? Android / iPhone help</summary><ol class="hint" style="padding-left:20px"><li>Turn on Location in your phone settings.</li><li>Android: Settings &gt; Apps &gt; Chrome &gt; Permissions &gt; Location &gt; Allow only while using the app. Turn on Use precise location if available.</li><li>Chrome: menu (three dots) &gt; Settings &gt; Site settings &gt; Location. Allow location for this site. If previously blocked, reset the site's location permission.</li><li>iPhone / iPad: Settings &gt; Privacy &amp; Security &gt; Location Services &gt; On. Select Safari Websites (or the browser you use), allow access while using the app and enable Precise Location.</li><li>Apple Safari: Settings &gt; Apps &gt; Safari &gt; Location &gt; Ask or Allow. For the individual website, open Safari Page Menu &gt; Website Settings &gt; Location &gt; Ask or Allow. On older iOS, Safari may be directly under Settings.</li><li>Open the approved private HTTPS form directly in Chrome (Android) or Safari (iPhone/iPad), not a WhatsApp, email or file-manager preview. Local HTML files may be blocked by the browser.</li><li>Return to the form, stay on this page, tap Capture / retry GPS and allow the location prompt. If accuracy is poor, enable Precise Location and move outdoors. After taking a selfie, return to this page and tap the GPS button if the automatic request is blocked. Wi-Fi-only iPads may report network-based location instead of satellite GPS.</li></ol><p class="hint">Coordinates are read-only and come from the phone's location service. A browser may report approximate coordinates; check the reported accuracy. This form cannot override permissions or disabled location services.</p></details></div>
+<div class="wide" id="shopSlot"><div class="photo"><div class="label">Shop Selfie <span class="req" aria-hidden="true">*</span></div><div class="photo-native-grid"><div class="photo-native-item"><label for="shopCamera" id="shopTakeSelfie" class="native-action">Take Selfie (Phone Camera)</label><input id="shopCamera" type="file" accept="image/*" capture="user" aria-label="Take Selfie"></div><div class="photo-native-item"><label for="shopUpload" class="native-action">Choose Selfie (Photo Library)</label><input id="shopUpload" type="file" accept="image/*" aria-label="Choose Selfie"></div></div><div class="camera-alternative"><button type="button" class="primary" id="shopLive" disabled>Open Front Camera (Live)</button><button type="button" class="danger" id="shopDelete" disabled>Delete</button></div><p id="photoRuntimeStatus" class="photo-runtime" role="status">Tap the actual file chooser under Take Selfie for the native camera, or Open Front Camera (Live). If the native picker opens the rear camera, switch to the front camera on the phone. Choose Selfie opens the photo library.</p><img class="preview" id="shopPreview" alt="Shop Selfie preview"><div class="fileinfo" id="shopInfo" role="status" aria-live="polite">No photo selected.</div></div></div><div class="field wide gps-field"><div class="label">GPS Location <span class="req" aria-hidden="true">*</span></div><div class="fields"><div class="field"><label for="latitude">Latitude <span class="req" aria-hidden="true">*</span></label><input id="latitude" readonly placeholder="LATITUDE" required></div><div class="field"><label for="longitude">Longitude <span class="req" aria-hidden="true">*</span></label><input id="longitude" readonly placeholder="LONGITUDE" required></div></div><div class="actions"><button type="button" id="gpsButton" class="primary">Capture / retry GPS</button><button type="button" id="gpsCheck">Check GPS access</button><button type="button" id="clearGPS" class="danger">Clear GPS</button></div><p id="gpsStatus" class="status" role="status" aria-live="polite">Tap Capture / retry GPS to request your location. GPS is also requested when a shop selfie is attached. On iPhone/iPad, tap Capture / retry GPS if the camera picker does not allow the automatic request.</p><p id="gpsAccessStatus" class="hint" role="status" aria-live="polite"></p><details id="gpsHelp" style="margin-top:10px"><summary>GPS not working? Android / iPhone help</summary><ol class="hint" style="padding-left:20px"><li>Turn on Location in your phone settings.</li><li>Android: Settings &gt; Apps &gt; Chrome &gt; Permissions &gt; Location &gt; Allow only while using the app. Turn on Use precise location if available.</li><li>Chrome: menu (three dots) &gt; Settings &gt; Site settings &gt; Location. Allow location for this site. If previously blocked, reset the site's location permission.</li><li>iPhone / iPad: Settings &gt; Privacy &amp; Security &gt; Location Services &gt; On. Select Safari Websites (or the browser you use), allow access while using the app and enable Precise Location.</li><li>Apple Safari: Settings &gt; Apps &gt; Safari &gt; Location &gt; Ask or Allow. For the individual website, open Safari Page Menu &gt; Website Settings &gt; Location &gt; Ask or Allow. On older iOS, Safari may be directly under Settings.</li><li>Open the approved private HTTPS form directly in Chrome (Android) or Safari (iPhone/iPad), not a WhatsApp, email or file-manager preview. Local HTML files may be blocked by the browser.</li><li>Return to the form, stay on this page, tap Capture / retry GPS and allow the location prompt. If accuracy is poor, enable Precise Location and move outdoors. After taking a selfie, return to this page and tap the GPS button if the automatic request is blocked. Wi-Fi-only iPads may report network-based location instead of satellite GPS.</li></ol><p class="hint">Coordinates are read-only and come from the phone's location service. A browser may report approximate coordinates; check the reported accuracy. This form cannot override permissions or disabled location services.</p></details></div>
 </div><div class="step-actions"><button type="button" data-step-to="0">Back</button><button type="button" class="primary" data-step-to="2">Next: User KYC</button></div></div></details>
 <details class="checklist-section" id="checklistSection03"><summary class="section-tab"><span class="section-number">03</span>User KYC</summary><div class="section-content" id="checklistSection03Content"><div class="fields">
 <div class="field wide"><label for="aadhaar">Aadhar Number <span class="req" aria-hidden="true">*</span></label><input id="aadhaar" inputmode="numeric" data-clean="digits" maxlength="12" pattern="[0-9]{12}" title="Enter exactly 12 digits" placeholder="12 DIGITS" required></div>
@@ -309,7 +364,7 @@ window.addEventListener('error', function (e) {
 <div class="actions"><button type="button" id="reloadBranches">Load / Refresh Branches</button><button type="button" id="manualBranchBtn">Enter branch manually</button><button type="button" id="testBranchAPI">Test online connection</button></div><p id="apiTestStatus" class="hint" role="status" aria-live="polite"></p>
 <details class="gps-field" style="margin-top:10px"><summary>Offline master setup (administrator)</summary><p class="hint" id="offlineBranchInfo" role="status" aria-live="polite"></p><div class="actions"><button type="button" data-picker="branchFile">Import IFSC Master CSV</button><button type="button" hidden id="saveOfflineBranches">Save HTML with master</button></div><p class="hint">For all-India offline coverage, download the <a href="https://github.com/razorpay/ifsc/releases/download/v2.0.62/IFSC.csv" target="_blank" rel="noopener noreferrer">public IFSC master CSV</a> or use the approved company master. Import, then save the new HTML and distribute it. Only public branch records are embedded.</p></details>
 <p class="hint">Online lookup: <a href="https://codein.co.in/ifsc-api/" target="_blank" rel="noopener noreferrer">codein RBI-derived directory</a> and <a href="https://findmebank.com/api-documentation" target="_blank" rel="noopener noreferrer">FindMeBank</a>. Only bank, branch state and public branch/city search are requested; account numbers are never sent. Verify branch and IFSC against the bank document.</p></div><div class="field"><label for="ifsc">IFSC Code <span class="req" aria-hidden="true">*</span></label><input id="ifsc" data-clean="alnum" maxlength="11" pattern="[A-Z]{4}0[A-Z0-9]{6}" title="IFSC: 4 letters, zero, then 6 letters or digits" placeholder="ABCD0123456" autocapitalize="characters" spellcheck="false" required><div class="actions" style="margin-top:7px"><button type="button" id="lookupIFSC">Find Branch by IFSC</button></div><p id="ifscHint" class="hint">Select a branch to fill IFSC automatically. Or enter the verified IFSC and tap Find Branch by IFSC. Never infer IFSC from account digits.</p></div>
-</div><div class="step-actions"><button type="button" data-step-to="2">Back</button><button type="button" class="primary" data-step-to="4">Next: Agent Details</button></div></div></details>
+</div><div class="step-actions"><button type="button" data-step-to="2">Back</button><button type="button" class="primary" data-step-to="4">Next: Consent &amp; Save</button></div></div></details>
 <script>
 /* Bank dropdown fallback: independent of the main application and network. */
 (function(){
@@ -342,14 +397,10 @@ window.addEventListener('error', function (e) {
   bank.addEventListener('change',function(){if(!window.reliveBankMainReady)manual.hidden=bank.value!=='__MANUAL__';});
 }());
 </script>
-<details class="checklist-section" id="agentDetails"><summary class="section-tab"><span class="section-number">05</span>Agent Details</summary><div class="section-content" id="agentDetailsContent"><div class="fields">
-<div class="field"><label for="agentCode">Agent Code <span class="req">*</span></label><input id="agentCode" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" inputmode="text" required placeholder="ENTER AGENT CODE" autocapitalize="characters" spellcheck="false" autocorrect="off" aria-describedby="agentLookupStatus"></div>
-<div class="field"><label for="agentName">Agent Name <span class="req">*</span></label><input id="agentName" type="text" readonly required placeholder="AUTO-FILLED FROM AGENT MASTER" aria-describedby="agentLookupStatus"></div>
-<p id="agentLookupStatus" class="hint wide" role="status" aria-live="polite">Enter a registered Agent Code. Agent Name fills automatically and cannot be edited. No password is required for lookup.</p><div class="actions wide"><button type="button" id="agentRetry">Check Agent Code</button></div><p id="agentDirectoryStatus" class="hint wide" role="status" aria-live="polite">Loading saved agent directory...</p>
-</div><div class="step-actions"><button type="button" data-step-to="3">Back</button><button type="button" class="primary" data-step-to="5">Next: Consent &amp; Save</button></div></div></details>
+
 </div></div>
-<div class="privacy"><label><input id="consent" type="checkbox" required><span><span class="req" aria-hidden="true">*</span> I confirm that I am authorised to collect and export these details and that any required consent has been obtained. Use only approved KYC handling procedures. Exported files contain sensitive information and are not encrypted. Tap Save to upload this checklist and attached photos, encrypted on this device, to the central All Details database. Only authorised administrators can decrypt and view all submissions.</span></label></div>
-<div class="bar"><button class="primary" type="button" id="saveDetails">Save</button><button type="button" id="exportZip">Prepare Excel + original photos (ZIP)</button><button type="button" id="exportExcel">Prepare Excel with images</button><button type="button" id="reset" class="danger">New Entry</button></div><p class="hint">Save adds a new horizontal row. New Entry clears the checklist but keeps the agent identity. Excel/ZIP export does not save another record.</p><div id="message" role="status" aria-live="polite"></div><div class="actions" style="margin:10px 0"><button type="button" id="transferLatest" disabled>Download last local backup (encrypted)</button><button type="button" id="transferAll">Download this device's local backups (encrypted)</button></div><p class="hint" id="transferStatus" role="status">New submissions are synced centrally on Save. Optional local encrypted backups are available if browser storage permits.</p><div class="save-panel" id="savePanel" hidden><h2>Your export is ready</h2><p class="hint" id="saveFile"></p><div class="actions"><a class="button primary" id="saveDownload" href="#" download>Save / Download</a><button type="button" id="saveShare" hidden>Share file / Save to Files</button></div><p class="hint">On iPhone, use Share file and select Save to Files if available. If Safari displays a file preview, use its Share button. Verify the file is saved before clearing the form.</p><p class="hint" id="shareStatus" role="status"></p></div>
+<div class="privacy"><label><input id="consent" type="checkbox" required><span><span class="req" aria-hidden="true">*</span> I confirm that I am authorised to collect and export these details and that any required consent has been obtained. Use only approved KYC handling procedures. Exported files contain sensitive information and are not encrypted. When central saving is configured, Save uploads encrypted data to the shared database. Otherwise, use Excel or ZIP export and store the file in an approved secure location.</span></label></div>
+<div class="bar"><button class="primary" type="button" id="saveDetails" hidden>Save to Central All Details</button><button type="button" id="exportZip">Prepare Excel + original photos (ZIP)</button><button type="button" id="exportExcel">Prepare Excel with images</button><button type="button" id="reset" class="danger">New Entry</button></div><p class="hint"><span id="saveModeNotice">Checking central save availability...</span> New Entry clears the checklist but keeps the agent identity.</p><div id="message" role="status" aria-live="polite"></div><div class="actions" style="margin:10px 0"><button type="button" id="transferLatest" disabled>Download last local backup (encrypted)</button><button type="button" id="transferAll">Download this device's local backups (encrypted)</button></div><p class="hint" id="transferStatus" role="status">New submissions are synced centrally on Save. Optional local encrypted backups are available if browser storage permits.</p><div class="save-panel" id="savePanel" hidden><h2>Your export is ready</h2><p class="hint" id="saveFile"></p><div class="actions"><a class="button primary" id="saveDownload" href="#" download>Save / Download</a><button type="button" id="saveShare" hidden>Share file / Save to Files</button></div><p class="hint">On iPhone, use Share file and select Save to Files if available. If Safari displays a file preview, use its Share button. Verify the file is saved before clearing the form.</p><p class="hint" id="shareStatus" role="status"></p></div>
 </form>
 <script>
 (function(){
@@ -364,9 +415,10 @@ window.addEventListener('error', function (e) {
 })();
 </script>
 <details id="agentAdmin" hidden class="master agent-admin">
-<summary>Agent Master &mdash; Administrator only</summary>
-<p class="hint">Local reference directory (optional). For central access, register each agent code/name in the cloud user table and issue a single-use activation code; the main form automatically fills the registered Agent Name from the Agent Code. There are no manual agent entry fields here. Saved checklists retain the original agent identity independently of later master changes.</p>
-<details hidden class="gps-field" id="agentUpgrade"><summary>Recover earlier configured HTML (only if needed)</summary><p class="hint">If an earlier configured form already contains your Agent Master, select that HTML and enter its Agent Master password. The upgraded download keeps the existing agent directory, its password, and any existing All Details and branch configurations. No records are deleted. Saved checklist rows are not embedded in HTML: keep the old file and encrypted submission backups.</p><div class="field"><label for="agentUpgradePassword">Existing Agent Master password</label><input type="password" id="agentUpgradePassword" autocomplete="current-password" maxlength="128"></div><div class="actions"><button type="button" id="agentUpgradePick" data-picker="agentUpgradeFile">Select previous configured HTML</button><input id="agentUpgradeFile" type="file" accept=".html,.htm,text/html"></div><p class="hint" role="status" id="agentUpgradeStatus"></p></details>
+<summary>Check Agent List / Agent Master &mdash; Administrator</summary>
+<p id="agentListAccessNote" class="hint">Unlock the local Agent Master to check its agent codes and names. Central registration is separate.</p>
+<p class="hint">Agent Code lookup uses this local reference directory. No activation code is needed for lookup. Administrators can update the master with an approved CSV. A code match identifies the listed name; it does not authenticate a person for central access.</p>
+<details class="gps-field" id="agentUpgrade"><summary>Recover earlier configured HTML (only if needed)</summary><p class="hint">If an earlier configured form already contains your Agent Master, select that HTML and enter its Agent Master password. The upgraded download keeps the existing agent directory, its password, and any existing All Details and branch configurations. No records are deleted. Saved checklist rows are not embedded in HTML: keep the old file and encrypted submission backups.</p><div class="field"><label for="agentUpgradePassword">Existing Agent Master password</label><input type="password" id="agentUpgradePassword" autocomplete="current-password" maxlength="128"></div><div class="actions"><button type="button" id="agentUpgradePick" data-picker="agentUpgradeFile">Select previous configured HTML</button><input id="agentUpgradeFile" type="file" accept=".html,.htm,text/html"></div><p class="hint" role="status" id="agentUpgradeStatus"></p></details>
 <div id="agentGate">
 <p id="agentGateIntro" class="admin-notice">Set an administrator password before sharing this form with agents.</p>
 <div class="fields"><div class="field"><label for="agentAdminPassword" id="agentPasswordLabel">Administrator password</label><input id="agentAdminPassword" type="password" maxlength="128" autocomplete="current-password" placeholder="Enter password"></div>
@@ -376,15 +428,27 @@ window.addEventListener('error', function (e) {
 <div id="agentAdminBody" hidden>
 <div class="actions"><button type="button" id="agentLock">Lock master</button><button type="button" id="agentChangePassword">Change password</button></div>
 <p class="admin-notice" id="agentMasterCount"></p>
+<h3>Registered Agent List (local master)</h3>
+<div class="field"><label for="agentListSearch">Search Agent Code or Name</label><input id="agentListSearch" type="search" autocomplete="off" placeholder="Search code or name"></div>
+<div class="agent-master-table" role="region" aria-label="Local agent list" tabindex="0"><table><thead><tr><th scope="col">Sr. No.</th><th scope="col">Agent Code</th><th scope="col">Agent Name</th></tr></thead><tbody id="agentListRows"></tbody></table></div>
+<p id="agentListCount" class="hint" role="status" aria-live="polite"></p>
+<div class="actions"><button type="button" id="agentListPrev">Previous</button><button type="button" id="agentListNext">Next</button></div>
 <h3>Import / backup Agent Master</h3><p class="hint">Upload an approved CSV containing AGENT CODE and AGENT NAME (EMPLOYEE CODE and EMPLOYEE NAME also accepted). One-agent files work too. New agents are added and existing codes are updated only by the administrator. Codes missing from a new upload are retained permanently unless browser data is cleared. Deletion is disabled. Save Excel files as CSV UTF-8 first.</p>
 <div class="actions"><button type="button" data-picker="agentMasterFile" id="agentImport">Import / update CSV</button><input type="file" id="agentMasterFile" accept=".csv,.txt,text/csv,text/plain"><button type="button" id="agentCSVTemplate">CSV template</button><button type="button" id="agentCSVExport">Backup Agent Master CSV</button></div>
 <p class="admin-notice">Agent Master retention: deletion and replacement are disabled. CSV imports add new codes or update names of matching codes only. Saving, New Entry, locking and password changes retain the directory. Keep a configured HTML and CSV backup.</p>
 <p class="admin-notice">The master is automatically retained in this browser. Download a configured HTML after initial setup or an authorised change, then distribute it once to agents. Agents do not need to re-import the master when reopening it. It includes the registered agents and password verifier, and any branch master loaded in this form. This directory has its own password. All Details has a separate setup and password. Configure both before distributing the HTML. Saved records and photos are never embedded in the HTML.</p>
-<div class="actions"><button type="button" hidden class="primary" id="agentSavePortable">Download configured HTML with Agent Master</button></div>
+<div class="actions"><button type="button" class="primary" id="agentSavePortable">Download configured HTML with Agent Master</button></div>
 <p id="agentAdminStatus" class="hint" role="status" aria-live="polite"></p>
 </div><div class="save-panel" id="agentPortablePanel" hidden><h2>Configured HTML ready</h2><p class="hint">Keep this configured copy; it includes the agent directory. Use the same copy on every phone.</p><div class="actions"><a class="button primary" id="agentPortableDownload" href="#" download>Save / Download HTML</a><button type="button" id="agentPortableShare" hidden>Share / Save to Files</button></div><p id="agentPortableStatus" class="hint" role="status"></p></div>
 <p class="hint">This password controls editing and viewing the master through the normal interface. The lookup directory is stored in the HTML/browser; the password is a normal-interface restriction, not encryption of the directory or server-side access control. Share only with authorised staff. Password creation and unlocking require Web Crypto (use a trusted HTTPS site or a compatible local browser). Browser storage may be unavailable; keep a configured HTML backup.</p>
 </details>
+<details id="centralAgentList" hidden class="master agent-admin"><summary>Check Central Agent List &mdash; Administrator only</summary>
+<p class="hint">Read-only view of agent registrations returned by the central database for your administrator account. This is separate from the local Agent Master. Database access policies determine which registrations are visible.</p>
+<div class="actions"><button id="centralAgentRefresh" type="button" class="primary">Load / Refresh Central Agent List</button></div>
+<div class="field"><label for="centralAgentSearch">Search Agent Code or Name</label><input id="centralAgentSearch" type="search" autocomplete="off" placeholder="Search code or name"></div>
+<div class="agent-master-table" role="region" aria-label="Central agent registrations" tabindex="0"><table><thead><tr><th scope="col">Sr. No.</th><th scope="col">Agent Code</th><th scope="col">Agent Name</th></tr></thead><tbody id="centralAgentRows"></tbody></table></div>
+<p id="centralAgentCount" class="hint" role="status" aria-live="polite">Select Load / Refresh to check central registrations.</p>
+<div class="actions"><button type="button" id="centralAgentPrev">Previous</button><button type="button" id="centralAgentNext">Next</button></div><p id="centralAgentStatus" class="hint" role="status" aria-live="polite"></p></details>
 <details id="allDetails" hidden class="master details-admin">
 <summary>All Details Sheet &mdash; Password Protected (Administrator only)</summary>
 <p class="hint">One saved checklist per row, with all details in horizontal columns, including the verified Agent Code and automatically filled Agent Name. This sheet has its own password; existing rows are not altered by Agent Master changes. Agents can save directly without a password. Only administrators need the separate password to view saved checklists.</p>
@@ -402,37 +466,20 @@ window.addEventListener('error', function (e) {
 </div>
 <p class="hint">Saved records and photos are encrypted before upload. Central All Details consolidates submissions from every connected phone automatically. Keep an approved encrypted backup and verify the database retention policy. Downloaded Excel and ZIP files are not encrypted. Use an approved secure location to store them.</p>
 </details>
-<footer>Shared central All Details &middot; Mobile-friendly &middot; Encrypted upload on Save</footer></main><div id="cameraOverlay" class="camera-overlay" hidden role="region" aria-labelledby="cameraTitle"><div class="camera-panel"><h2 id="cameraTitle">Camera</h2><p id="cameraStatus" class="hint" role="status" aria-live="polite"></p><video id="liveCamera" autoplay muted playsinline webkit-playsinline hidden></video><div class="actions"><button type="button" id="cameraSnap" class="primary" disabled>Capture photo</button><button type="button" id="cameraNative" hidden>Open phone camera</button><button type="button" id="cameraCancel" class="danger">Close / stop live camera</button></div><div class="photo-native-item" style="margin-top:10px;display:none" hidden><label for="cameraNativeFile">Use phone camera instead (native picker)</label><input type="file" id="cameraNativeFile" accept="image/*" capture="user"></div></div></div>
+<footer>Agent Master lookup &middot; Mobile-friendly &middot; Shared saving only when configured</footer></main><div id="cameraOverlay" class="camera-overlay" hidden role="region" aria-labelledby="cameraTitle"><div class="camera-panel"><h2 id="cameraTitle">Camera</h2><p id="cameraStatus" class="hint" role="status" aria-live="polite"></p><video id="liveCamera" autoplay muted playsinline webkit-playsinline hidden></video><div class="actions"><button type="button" id="cameraSnap" class="primary" disabled>Capture photo</button><button type="button" id="cameraNative" hidden>Open phone camera</button><button type="button" id="cameraCancel" class="danger">Close / stop live camera</button></div><div class="photo-native-item" style="margin-top:10px;display:none" hidden><label for="cameraNativeFile">Use phone camera instead (native picker)</label><input type="file" id="cameraNativeFile" accept="image/*" capture="user"></div></div></div>
+<script id="embeddedPinDirectory" type="application/json">{"source":"IndiaPost/pin public CSV records, starter coverage only; 400088: India Post directory and Local Government Directory (locationpincode.com/pincode/400088/, pincode.indiacustomercare.com/400088/)","complete":false,"rows":{"410206":[["MAHARASHTRA","RAIGARH(MH)","PANVEL","ADAI"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","GAVAN"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","JCI KAMOTHE"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","JUI"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","KELEVANE"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","KHANDA COLONY"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","KUNDEVAHAL"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","MORBE"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","NHAVA"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","PANVEL CITY"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","PANVEL"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","PARGAON"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","SOMATANE"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","ULWA"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","VAHAL"],["MAHARASHTRA","RAIGARH(MH)","PANVEL","VAJE"],["MAHARASHTRA","RAIGARH(MH)","URAN","AWRE"],["MAHARASHTRA","RAIGARH(MH)","URAN","CHIRNER"],["MAHARASHTRA","RAIGARH(MH)","URAN","DIGHODE"],["MAHARASHTRA","RAIGARH(MH)","URAN","JASAI"],["MAHARASHTRA","RAIGARH(MH)","URAN","KOPROLI"],["MAHARASHTRA","RAIGARH(MH)","URAN","VASHENI"],["MAHARASHTRA","RAIGARH(MH)","KHALAPUR","CHAWK"],["MAHARASHTRA","RAIGARH(MH)","KHALAPUR","LODHIVALI"],["MAHARASHTRA","RAIGARH(MH)","KHALAPUR","WAVANDHAL"],["MAHARASHTRA","RAIGARH(MH)","KHALAPUR","WAVARLE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","NERE"]],"410201":[["MAHARASHTRA","RAIGARH(MH)","PANVEL","AMBIVALI"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","BEED BUDRUK"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","BHIVPURI CAMP"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","CHINCHWALI"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","DAHIVALI T.NEED"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","GAULWADI"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","GAURKAMATH"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","GUNDGE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","HUMGAON"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","JAMBRUNG"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KADAV"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KASHELE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KHANDAS"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KIRWALI"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KONDIVADE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","KOSHANE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","MANDAVANE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","NANDGAON"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","NASARAPUR"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","PALASDARI"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","SALOKH T.NEED"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","SUGAWE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","TIWARE"],["MAHARASHTRA","RAIGARH(MH)","KARJAT","VENGAON"],["MAHARASHTRA","RAIGARH(MH)","","KARJAT"],["MAHARASHTRA","RAIGARH(MH)","","PATHRAJ"]],"400001":[["MAHARASHTRA","MUMBAI","MUMBAI","BAZARGATE"],["MAHARASHTRA","MUMBAI","MUMBAI","M.P.T."],["MAHARASHTRA","MUMBAI","MUMBAI","MUMBAI G.P.O."],["MAHARASHTRA","MUMBAI","MUMBAI","STOCK EXCHANGE"],["MAHARASHTRA","MUMBAI","MUMBAI","TAJMAHAL"],["MAHARASHTRA","MUMBAI","MUMBAI","TOWN HALL"],["MAHARASHTRA","RAIGARH(MH)","URAN","ELEPHANTA CAVES PO"]],"110001":[["DELHI","CENTRAL DELHI","NEW DELHI","BARODA HOUSE"],["DELHI","CENTRAL DELHI","NEW DELHI","BENGALI MARKET"],["DELHI","CENTRAL DELHI","NEW DELHI","BHAGAT SINGH MARKET"],["DELHI","CENTRAL DELHI","NEW DELHI","CONNAUGHT PLACE"],["DELHI","CENTRAL DELHI","NEW DELHI","CONSTITUTION HOUSE"],["DELHI","CENTRAL DELHI","NEW DELHI","ELECTION COMMISSION"],["DELHI","CENTRAL DELHI","NEW DELHI","JANPATH"],["DELHI","CENTRAL DELHI","NEW DELHI","KRISHI BHAWAN"],["DELHI","CENTRAL DELHI","NEW DELHI","LADY HARDING MEDICAL COLLEGE"],["DELHI","CENTRAL DELHI","NEW DELHI","NORTH AVENUE"],["DELHI","CENTRAL DELHI","NEW DELHI","PARLIAMENT HOUSE"],["DELHI","CENTRAL DELHI","NEW DELHI","PATIALA HOUSE"],["DELHI","CENTRAL DELHI","NEW DELHI","PRAGATI MAIDAN CAMP"],["DELHI","CENTRAL DELHI","NEW DELHI","PRAGATI MAIDAN"],["DELHI","CENTRAL DELHI","NEW DELHI","RAIL BHAWAN"],["DELHI","CENTRAL DELHI","NEW DELHI","SANSAD MARG"],["DELHI","CENTRAL DELHI","NEW DELHI","SANSADIYA SOUDH"],["DELHI","CENTRAL DELHI","NEW DELHI","SECRETARIAT NORTH"],["DELHI","CENTRAL DELHI","NEW DELHI","SHASTRI BHAWAN"],["DELHI","CENTRAL DELHI","NEW DELHI","SUPREME COURT"],["DELHI","NEW DELHI","NEW DELHI","NEW DELHI G.P.O."]],"400088":[["MAHARASHTRA","MUMBAI SUBURBAN","KURLA","GOVANDI"],["MAHARASHTRA","MUMBAI SUBURBAN","KURLA","T F DEONAR"],["MAHARASHTRA","MUMBAI SUBURBAN","KURLA","TROMBAY"]]}}</script>
 <script id="embeddedDetailsConfig" type="application/json">null</script>
 <script id="cloudConfig" type="application/json">{"url":"https://REPLACE_PROJECT.supabase.co","key":"REPLACE_WITH_PUBLISHABLE_KEY"}</script>
 <script id="defaultDetailsConfig" type="application/json">{"version":1,"id":"7753d641f0deeb027bf0253a4ebd8b31","salt":"0fa9499d328d95c650ceadff2dcfab38","iv":"92b6583e55ac517fda6d2e5e","publicKey":{"kty":"RSA","n":"vjreQSt4Y__u2hVcOK8V9f1wnfQKTbZY3qzSAgiZXLFj5QiTMTbz8GpIaYHsV0yQa203f2wTjrAfZxb1O2ZCKhf3Q6rWD6JQ4R7-SVV5BtEfMsTdhW2XdYLlofyz1gWDFAdkFz6iKgmlUip9y13N9fYzGCJ57M9v6-tLpvH70WRMORXzYCwleplYzr-N9PltvJ7eQjQEeLP70DGDe3lhZPt3Pi8AsIZVXkMW7nT6oRlOM7jTbvaJE3oj3JnFnyNVd6G0TLDL0vrQsJTRIoka7CVj0sTP30GQn8wSTiWWplV14jwNQkH-UHeObW4E94t7BdXyhPaGE553qGa0IWcBxw","e":"AQAB","alg":"RSA-OAEP-256","key_ops":["wrapKey"],"ext":true},"privateKey":"5533m5wKPExxTFCyidl/Are7jCkpKof//jb40bOVQhXNNhG63nTq8NWEl3my5djHpYbJ6KJs4zqhyUHS638xdAuW6EOQ4o0bs3uFSXsepmyhAswyDzhWBkq5ghWZ5R+SIR/4JPI5hHZulYPehAK/qWCBYG4Iho6sac1s/UjK333OkAs07nXIMC1MryhW61oDJTk6Ag1YKbGA93Tc61utTsoIKBtnz4/ZpKG7ysUxTG1533rZQzrwZHgpkxH1DPwYtcl/qGK4tOiBhigsC5Ph2zqoS6ffQWncoJHxtsdc6R6ix15pZLhZuC1eJ3YNAyaDhsmffeTlxczOORXokfPQc5oNmiKuoxpO+vkq/vvUTvnowbxooKI/ambjxacMMqH1ob86WSGaPcxtuFBlZxy6HViHqumEuUHznpNM72WMW0CEe/Cj7D9v98Qpy2/cQVwj43PGRoSOc0PD92sFKd/h6J/VQrtwxdQehHCSButxPVa3yHvLkjN61Z6v/GTtTW1vqpeeVzZI9vuMmeWKVqfR3StSd/1DG+E5mCGBIYHzeeKrrWUx0Eo31jBpKMVUDA7rxDprxxRk9ST2TtC5X1rAJ2whrlgAG/CjyAR1VRDF9atXjcRtKV+rmKaKvIW9TtDjvR6SZxLyAXBplQ7KPNo1ipF6L16DkW7UaAAUfF9VB61cd/e9xFEP+IC+pdU9j1wNwXPyeHfqbQxNhL64tqzHJIDnxFBILJlB1V0IgXGHf/LvMxJGIbaHUVjTkktLzdrtpHsm/tiF7peb2YZjok9R/xAkKvHIGYXm5wj9d7iOCGt0m2Np4JOSYpVVUVhjRsOqcbemaJDYBJGpmlx3AhOny1SJu8L1/rK7Ao8peWiGmeuK/lViQXxHjpO345rv0H+TaGOgwedWI2aE5mFzuuZFv+AY0aD6p2pr4uomtaR3Bs3gE8B+Jh4Ib8JpZbOAT5BNLYuOK/gScMMRszKjqBoV07iizkYzVXigg+WnzQmE9tKXirtFbU+PuUUiBEQZLYBXwOvgx6t2ZZ9vcy2mBFqdqmUcwfElTNcMtu455hbrIEvKtlzFVIF6hayGdpME9VugaQhUuX761jGLBp9+6onxes4m6FhvP19T89zhPPqjVHV4R1nnDrVvre3IxslQERlKntDPRpPw2DOCPHTzvoXWp5O1uiET24Rl0YC5uxnq/dIdoQXl/MBT/0Oj4yycRW2gtEE4Cc5KPUcaVvhj169mvEV+QtwrIVrdeeEo9EeXCbXM5DgZpFHeMC6u6mWQLNCXFwHZcrl929j9PZOj26E3ATC32uB8CdQy2YCp4Sjj1Lgdj1YYN4PWtlXZHdjyfgzTaW7ekmyZ6byHefXfgFJleLNVxhqDuw3YTlkIvInxZZhobWC338a1QiGhHvUMKbp+oIgIYHuKyGggD/VWLfWHtwAtBIikQvktD4h9efQQEivqmavZAkIWpkLA9xu/iOpqQU8Zb+2vWIIP7qPqlL+OQtgNr+RF3SIlYnCsSfK2PZsPZY1tjmRaZwTGjtoxFSEH/fH7KLtAasAW7KrEJby48CZ8X4ysQufzsr9Frjesium3h/asUFi33HD+0tJcepO7JNxuUEZ3Bh/zLvhhnHgm3t+GGEJ5TQa9Wv2sErKNQExZ"}</script>
-<script id="embeddedAgentMaster" type="application/json">{"version":1,"id":"","revision":0,"salt":"","hash":"","rows":[]}</script>
+
 <script id="embeddedBranches" type="application/json">{"source":"Partial starter directory: Maharashtra and Delhi examples. Delhi examples: codein RBI-derived IFSC v2.0.62 public sample, 12-Dec-2026.","complete":false,"rows":[["STATE BANK OF INDIA","PANVEL","SBIN0000448","PANVEL","","MAHARASHTRA"],["STATE BANK OF INDIA","ONGC PANVEL","SBIN0011126","PANVEL","","MAHARASHTRA"],["STATE BANK OF INDIA","KARANJADE","SBIN0061517","PANVEL","","MAHARASHTRA"],["STATE BANK OF INDIA","RASMECCC PANVEL","SBIN0021117","PANVEL","","MAHARASHTRA"],["BANK OF BARODA","PANVEL","BARB0PANVEL","PANVEL","","MAHARASHTRA"],["BANK OF BARODA","NEW PANVEL","BARB0NEWPAN","PANVEL","","MAHARASHTRA"],["BANK OF BARODA","NEW PANVEL SEC 19","BARB0VJNPAN","PANVEL","","MAHARASHTRA"],["BANK OF INDIA","PANVEL","BKID0001212","PANVEL","","MAHARASHTRA"],["ICICI BANK","KARANJADE","ICIC0004841","PANVEL","","MAHARASHTRA"],["ICICI BANK","KHARGHAR SECTOR 17","ICIC0007047","PANVEL","","MAHARASHTRA"],["ICICI BANK","KHARGHAR SECTOR 35","ICIC0007277","PANVEL","","MAHARASHTRA"],["DCB BANK","ULWE","DCBL0000499","PANVEL","","MAHARASHTRA"],["NKGSB CO-OPERATIVE BANK","PANVEL","NKGS0000031","PANVEL","","MAHARASHTRA"],["AXIS BANK","PANVEL","UTIB0000036","PANVEL","","MAHARASHTRA"],["AXIS BANK","NEW PANVEL","UTIB0000652","PANVEL","","MAHARASHTRA"],["AXIS BANK","KALAMBOLI","UTIB0001965","PANVEL","","MAHARASHTRA"],["AXIS BANK","KAMOTHE NAVI MUMBAI","UTIB0000885","PANVEL","","MAHARASHTRA"],["AXIS BANK","KHANDA COLONY","UTIB0003839","PANVEL","","MAHARASHTRA"],["AXIS BANK","SECTOR FOURTEEN TALOJA","UTIB0004753","PANVEL","","MAHARASHTRA"],["HDFC BANK","MUMBAI - PANVEL","HDFC0000256","PANVEL","","MAHARASHTRA"],["HDFC BANK","MUMBAI - CHEMBUR","HDFC0000013","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - DADAR","HDFC0000084","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - KURLA","HDFC0000836","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - NERUL","HDFC0000258","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - KALYAN","HDFC0000194","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - THANE WEST","HDFC0000146","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - VASHI EXTN COUNTER","HDFC0000540","MUMBAI","","MAHARASHTRA"],["HDFC BANK","MUMBAI - DOMBIVALI EAST","HDFC0000175","MUMBAI","","MAHARASHTRA"],["HDFC BANK","ANDHERI EAST - MAROL","HDFC0000592","MUMBAI","","MAHARASHTRA"],["HDFC BANK","NEW DELHI - ROHINI","HDFC0000272","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR ELEVEN-DELHI-DELHI","HDFC0000393","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR-EIGHT","HDFC0000886","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR NINE","HDFC0001347","DELHI","","DELHI"],["HDFC BANK","SECTOR SEVEN, ROHINI, NEW DELHI","HDFC0002072","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR XXIV","HDFC0003919","DELHI","","DELHI"],["HDFC BANK","SECTOR XV ROHINI","HDFC0004782","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR III","HDFC0008008","DELHI","","DELHI"],["HDFC BANK","ROHINI SECTOR XVIII","HDFC0008825","DELHI","","DELHI"],["HDFC BANK","ROHINI SEC XXI","HDFC0010936","DELHI","","DELHI"],["HDFC BANK","ROHINI SEC XVI","HDFC0011668","DELHI","","DELHI"]]}</script>
-<script>
-/* Mobile lookup is deliberately independent of storage, network and Web Crypto. */
-(function(){
-  'use strict';
-  var code=document.getElementById('agentCode'),name=document.getElementById('agentName');
-  var status=document.getElementById('agentLookupStatus'),directory=document.getElementById('agentDirectoryStatus');
-  var map=Object.create(null),count=0,composing=false;
-  function normalize(v){v=String(v==null?'':v);if(typeof v.normalize==='function')v=v.normalize('NFKC');return v.toUpperCase().replace(/[\s\u00AD\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g,'');}
-  try{var data=JSON.parse(document.getElementById('embeddedAgentMaster').textContent);for(var i=0;i<data.rows.length;i++){var r=data.rows[i],k=normalize(r[0]);if(/^[A-Z0-9]{1,40}$/.test(k)&&typeof r[1]==='string'&&r[1].trim()){if(!Object.prototype.hasOwnProperty.call(map,k))count++;map[k]=r[1];}}}catch(e){}
-  function lookup(){if(window.reliveAgentMainReady||composing)return;var k=normalize(code.value),n=map[k]||'';if(name.value!==n)name.value=n;status.textContent=n?'Agent Name verified automatically.':!count?'No agent directory is embedded in this copy.':k?'Agent Code not registered. Check the entered code.':'Enter your registered Agent Code.';directory.textContent=count?count+' agent(s) embedded in this file. No password or internet required for lookup.':'Use a configured copy from your administrator.';if(code.setCustomValidity)code.setCustomValidity(k&&!n?'Agent Code is not registered.':'');}
-  var events=['input','change','keyup','blur'];for(var i=0;i<events.length;i++)code.addEventListener(events[i],lookup,false);
-  code.addEventListener('paste',function(){setTimeout(lookup,0);},false);
-  code.addEventListener('compositionstart',function(){composing=true;},false);
-  code.addEventListener('compositionend',function(){composing=false;lookup();},false);
-  document.getElementById('agentRetry').addEventListener('click',lookup,false);
-  window.addEventListener('pageshow',lookup,false);
-  var timer=setInterval(function(){if(window.reliveAgentMainReady){clearInterval(timer);return;}lookup();},500);
-  lookup();
-}());
-</script>
+
 <script>
 (function(){var e=document.getElementById('browserMode');var local=location.protocol!=='https:',framed=false;try{framed=window.top!==window.self;}catch(err){framed=true;}var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);e.textContent=local||framed?'OPEN IN BROWSER: this is a local file, preview or embedded page. For camera and central Save, open the deployed HTTPS link directly in '+(ios?'Safari':'Chrome')+'. Do not enter real KYC data in this preview.':'HTTPS browser page detected. '+(ios?'For iPhone, allow Camera in Safari Website Settings.':'Allow camera and location permissions if requested.')+' Check that the status below reads Form ready before entering KYC data.';if(!Array.prototype.flatMap)Array.prototype.flatMap=function(fn,ctx){return Array.prototype.concat.apply([],this.map(fn,ctx));};if(!Object.fromEntries)Object.fromEntries=function(entries){var result={};for(var entry of entries)Object.defineProperty(result,entry[0],{value:entry[1],writable:true,enumerable:true,configurable:true});return result;};if(!window.queueMicrotask)window.queueMicrotask=function(fn){Promise.resolve().then(fn);};})();
 </script>
 <script>
 const cleanFormTemplate = document.documentElement.cloneNode(true);
+(function(){for(const id of ['agentCode','agentName']){const e=cleanFormTemplate.querySelector('#'+id);e.value='';e.removeAttribute('value');e.classList.remove('matched','unmatched');}const p=cleanFormTemplate.querySelector('#agentLookupStatus');p.textContent='Enter your registered Agent Code.';p.classList.remove('agent-lookup-ok','agent-lookup-bad');})();
 // Keep portable copies independent of the date on the administrator's device.
 (function () { const t = cleanFormTemplate; const sel = t.querySelector('#dateChoice'); sel.innerHTML = '<option value="">LOADING DATES...</option>'; sel.disabled = true; t.querySelector('#date').setAttribute('value', ''); for (const id of ['dateYear', 'dateMonth', 'dateDay']) {
     const e = t.querySelector('#' + id);
@@ -521,6 +568,92 @@ function findCol(h, aliases) { for (const a of aliases) {
         return i;
 } return -1; }
 let geo = new Map(), referenceBusy = false;
+// The current PIN uses its own filtered geography, independent of the full master.
+let activePinGeo = null, pinLookupValue = '', pinLookupPending = false, pinLookupTimer = null, pinLookupAbort = null, pinOrigin = 'none', pinPreferredLocation = [];
+let bundledGeoReady = false;
+let embeddedPinDirectory = {rows:{},complete:false,source:''};
+try { embeddedPinDirectory = JSON.parse($('embeddedPinDirectory').textContent); } catch(e) {}
+let localPinMaster = null, localPinMasterSource = '';
+// Stored master is a public directory, not a history of entered customer PINs.
+function pinMasterDB() { return new Promise((resolve,reject)=>{try{if(!window.indexedDB)throw Error('Storage unavailable');const q=indexedDB.open('relive.public.postal.master.v1',1);q.onupgradeneeded=()=>q.result.createObjectStore('directory');q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error);q.onblocked=()=>reject(Error('Storage blocked'));}catch(e){reject(e);}}); }
+async function pinMasterStore(text, source) { try {const db=await pinMasterDB();try{await new Promise((resolve,reject)=>{const t=db.transaction('directory','readwrite');t.objectStore('directory').put({text,source},'master');t.oncomplete=resolve;t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error);});}finally{db.close();}return true;}catch(e){return false;} }
+async function pinMasterRestore() { try {const db=await pinMasterDB();let data;try{data=await new Promise((resolve,reject)=>{const q=db.transaction('directory','readonly').objectStore('directory').get('master');q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error);});}finally{db.close();}if(data&&typeof data.text==='string'&&!localPinMaster){const restored=locationFromCSV(data.text);localPinMaster=restored.map;localPinMasterSource=data.source||'Saved public PIN master';pinCache.clear();setGeo(restored,localPinMasterSource,true);if(pinLookupPending&&pinValid($('pincode').value)){const found=pinFromLocal($('pincode').value);if(found)applyPinData(found.data,$('pincode').value,pinRequest,found.source);}}}catch(e){} }
+
+
+// V44: make the imported public reference portable. Do not clone the live form
+// or serialize a customer's entered fields, photos, passwords or saved records.
+function portablePinRows(){
+    const result=Object.assign(Object.create(null),embeddedPinDirectory.rows||{});
+    if(localPinMaster){
+        const incoming=Object.create(null);
+        for(const [st,ds] of localPinMaster)for(const [di,ts] of ds)for(const [ta,cs] of ts)for(const [ci,ps] of cs)for(const pin of ps){
+            if(!incoming[pin])incoming[pin]=[];incoming[pin].push([st,di,ta,ci]);
+        }
+        Object.assign(result,incoming);
+    }
+    return result;
+}
+function updatePinCoverage(){
+    const bundled=Object.keys(embeddedPinDirectory.rows||{}).length;
+    const loaded=localPinMaster?Object.keys(portablePinRows()).length:bundled;
+    $('pinCoverage').textContent=loaded.toLocaleString('en-IN')+' distinct PIN codes available in the local reference ('+bundled.toLocaleString('en-IN')+' embedded in this HTML). '+(loaded<15000?'Partial coverage; import the complete approved India PIN master for nationwide use.':'Check the source date and coverage before distributing.');
+    $('pinOfflineHint').textContent=bundled.toLocaleString('en-IN')+' PIN codes bundled in this file.'+(localPinMaster?' A downloaded/imported master is also loaded.':'')+(bundled<15000?' Other PINs need an internet lookup or a larger imported master.':'');
+    $('pinMasterDownload').disabled=!localPinMaster;
+}
+function downloadOfflinePinForm(){
+    if(!localPinMaster)return;
+    try{
+        const rows=portablePinRows(),n=Object.keys(rows).length;
+        const copy=cleanFormTemplate.cloneNode(true);
+        const pack={source:'Imported public PIN directory: '+localPinMasterSource+'; existing embedded reference retained for missing PINs',complete:n>=15000,rows:rows};
+        copy.querySelector('#embeddedPinDirectory').textContent=JSON.stringify(pack).replace(/</g,'\\u003c');
+        // Start with the clean configuration and no user-entered data.
+        copy.querySelector('#pinMasterDownload').disabled=true;
+        copy.querySelector('#pinCoverage').textContent='Checking bundled PIN coverage...';
+        copy.querySelector('#pinOfflineHint').textContent='Checking offline PIN master...';
+        downloadBlob(new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'}),'Relive_Agent_Checklist_v44_Offline_PIN_Master.html');
+        $('pinCoverage').textContent='Download requested: '+n.toLocaleString('en-IN')+' distinct PIN codes embedded. Open the downloaded HTML to verify the count before deployment.';
+    }catch(e){statusLoc('Offline HTML could not be created: '+e.message,true);}
+}
+
+const pinCache = new Map();
+function pinValid(pin) { return /^[1-9][0-9]{5}$/.test(pin); }
+function filterGeoByPin(map, pin) { const result = new Map(); let count = 0; for (const [st, ds] of map) for (const [di, ts] of ds) for (const [ta, cs] of ts) for (const [ci, ps] of cs) if (ps.has(pin) && addGeo(result, st, di, ta, ci, pin)) count++; return { map: result, count, skipped: 0 }; }
+function onlyChoice(items) { return items.length === 1 ? items[0] : ''; }
+function matchingOrSingle(value, items) { return items.includes(value) ? value : onlyChoice(items); }
+function resetPinLookup() { clearTimeout(pinLookupTimer); if (pinLookupAbort) pinLookupAbort.abort(); pinLookupAbort = null; pinRequest++; activePinGeo = null; pinLookupValue = ''; pinLookupPending = false; pinOrigin='none'; pinPreferredLocation=[]; $('pinField').setAttribute('aria-busy','false'); $('findPin').hidden = true; $('findPin').disabled = false; $('pinChoices').hidden=true; $('pinChoices').disabled=true; $('selectLocationFirst').hidden=true; $('lookupStatus').className = 'hint'; $('lookupStatus').textContent = 'Enter a six-digit PIN, or select the location below to auto-fill the PIN.'; }
+function ensureBundledGeo(){
+    if(bundledGeoReady)return;bundledGeoReady=true;
+    for(const pin of Object.keys(embeddedPinDirectory.rows||{})){
+        if(!pinValid(pin))continue;
+        for(const row of embeddedPinDirectory.rows[pin]){
+            if(!Array.isArray(row))continue;
+            const st=normalizeState(row[0]),di=U(row[1]);let ta=U(row[2]),ci=U(row[3]);
+            if(!ta||['NA','N/A','NULL','NONE','-','NIL'].includes(ta))ta='NOT AVAILABLE';
+            ci=ci.replace(/\s+(B\.?\s*O\.?|S\.?\s*O\.?|H\.?\s*O\.?)$/i,'').trim()||'NOT AVAILABLE';
+            addGeo(geo,st,di,ta,ci,pin);
+        }
+    }
+}
+function locationOptions(id,items,placeholder,value,enabled,manual){
+    const el=$(id), values=['',...sort(items),...(manual?[OTHER]:[])];
+    // Avoid replacing the native iOS select while the same option list is active.
+    if(el.options.length!==values.length||values.some((v,i)=>el.options[i].value!==v)){
+        el.innerHTML='';el.append(new Option(placeholder,''));for(const v of values.slice(1))el.append(new Option(v===OTHER?'OTHER - ENTER MANUALLY':v,v));
+    }
+    if(el.value!==(value||''))el.value=value||'';
+    el.disabled=!enabled;
+}
+function setDerivedPin(pins,prevPin){
+    const choice=$('pinChoices'),pin=$('pincode');
+    pins=sort([...pins]);
+    const value=pins.length===1?pins[0]:pins.length>1?(pins.includes(prevPin)?prevPin:''):(pinOrigin==='location'?'':prevPin||'');
+    locationOptions('pinChoices',pins,'SELECT PIN CODE',pins.includes(value)?value:'',pins.length>1,false);choice.hidden=pins.length<=1;
+    if(pins.length){pinOrigin='location';if(pin.value!==value)pin.value=value;pinLookupValue=value;pinStatus(pins.length===1?'PIN Code filled automatically from the selected location.':value?'PIN Code selected from matching postal records.':'Several PIN codes match this location. Select the correct PIN from the dropdown.','ok');}
+    else {if(pin.value!==value)pin.value=value;pinLookupValue=value;if(!pinLookupPending&&pinOrigin!=='entered')pinStatus(locValue('city')?'PIN not available in the loaded master. Enter the verified six-digit PIN manually.':'Enter a PIN, or select the location to fill the PIN automatically.','');}
+    $('selectLocationFirst').hidden=!(activePinGeo||pinLookupValue||$('state').value);
+}
+
 function addGeo(map, st, di, ta, ci, pin) { if (!STATES.includes(st) || !di || !ta || !ci || !(/^[1-9][0-9]{5}$/).test(pin))
     return false; let m = map; for (const key of [st, di, ta]) {
     if (!m.has(key))
@@ -529,14 +662,15 @@ function addGeo(map, st, di, ta, ci, pin) { if (!STATES.includes(st) || !di || !
 } if (!m.has(ci))
     m.set(ci, new Set()); const pins = m.get(ci), before = pins.size; pins.add(pin); return pins.size !== before; }
 function locationFromCSV(text) { const rows = parseCSV(text); if (rows.length < 2)
-    throw Error('No data rows found. Include a header row.'); const h = rows[0].map(head), cols = [findCol(h, ['STATE', 'STATENAME', 'STATENAMEENGLISH']), findCol(h, ['DISTRICT', 'DISTRICTNAME', 'DISTRICTNAMEENGLISH']), findCol(h, ['TALUKA', 'TALUK', 'TEHSIL', 'SUBDISTRICT', 'SUBDISTRICTNAME', 'SUBDISTRICTNAMEENGLISH', 'BLOCK']), findCol(h, ['CITY', 'VILLAGE', 'VILLAGENAME', 'VILLAGENAMEENGLISH', 'CITYVILLAGE', 'OFFICENAME', 'POSTOFFICENAME', 'OFFICE NAME', 'LOCALBODYNAMEENGLISH']), findCol(h, ['PINCODE', 'PIN', 'POSTALCODE', 'PINCODES', 'VILLAGEPINCODE', 'PINCODELIST'])]; if (cols.some(c => c < 0))
-    throw Error('Missing required columns. Use STATE, DISTRICT, TALUKA, CITY, PINCODE, or equivalent India Post / LGD headings.'); let map = new Map(), count = 0, skipped = 0; for (let i = 1; i < rows.length; i++) {
+    throw Error('No data rows found. Include a header row.'); const h = rows[0].map(head), cols = [findCol(h, ['STATE', 'STATENAME', 'STATENAMEENGLISH']), findCol(h, ['DISTRICT', 'DISTRICTNAME', 'DISTRICTNAMEENGLISH']), findCol(h, ['TALUKA', 'TALUK', 'TEHSIL', 'SUBDISTRICT', 'SUBDISTRICTNAME', 'SUBDISTRICTNAMEENGLISH', 'BLOCK']), findCol(h, ['CITY', 'VILLAGE', 'VILLAGENAME', 'VILLAGENAMEENGLISH', 'CITYVILLAGE', 'OFFICENAME', 'POSTOFFICENAME', 'OFFICE NAME', 'LOCALBODYNAMEENGLISH']), findCol(h, ['PINCODE', 'PIN', 'POSTALCODE', 'PINCODES', 'VILLAGEPINCODE', 'PINCODELIST'])]; if ([cols[0],cols[1],cols[4]].some(c=>c<0))
+    throw Error('Missing required columns. Use STATE, DISTRICT, PINCODE. Include TALUKA and CITY when available.'); let map = new Map(), count = 0, skipped = 0; for (let i = 1; i < rows.length; i++) {
     const r = rows[i];
     let [st, di, ta, ci, p] = cols.map(c => U(r[c]));
     st = normalizeState(st);
     if (['NA', 'N/A', 'NULL', 'NIL', '-', 'NONE'].includes(ta) || !ta)
         ta = 'NOT AVAILABLE';
     ci = ci.replace(/\s+(B\.?\s*O\.?|S\.?\s*O\.?|H\.?\s*O\.?)$/i, '').trim();
+    if(!ci||['NA','N/A','NULL','NIL','-','NONE'].includes(ci))ci='NOT AVAILABLE';
     let pins = p.match(/\b[1-9][0-9]{5}\b/g) || [];
     let valid = STATES.includes(st) && di && ta && ci && pins.length;
     if (!valid) {
@@ -551,30 +685,54 @@ function locationFromCSV(text) { const rows = parseCSV(text); if (rows.length < 
 function statusLoc(text, error = false) { $('locationStatus').textContent = text; $('locationStatus').classList.toggle('warn', error); $('areaStatus').textContent = text; $('areaStatus').classList.toggle('warn', error); }
 function locValue(id) { return $(id).value === OTHER ? U($(id + 'Manual').value) : $(id).value; }
 function locationValues() { return ['state', locValue('district'), locValue('taluka'), locValue('city'), $('pincode').value].map((v, i) => i === 0 ? $('state').value : v); }
-function setLocSelect(id, items, placeholder, value, enabled, forceManual = false) { const sel = $(id), input = $(id + 'Manual'); fill(id, items, placeholder); sel.append(new Option('OTHER - ENTER MANUALLY', OTHER)); sel.disabled = !enabled; if (enabled && value && items.includes(value) && !forceManual) {
-    sel.value = value;
-    input.value = '';
+function setLocSelect(id, items, placeholder, value, enabled, forceManual = false) {
+    const sel=$(id), input=$(id+'Manual');
+    const selected=enabled&&value&&items.includes(value)&&!forceManual?value:enabled&&(value||forceManual)?OTHER:'';
+    locationOptions(id,items,placeholder,selected,enabled,true);
+    const manualValue=selected===OTHER?(value||''):'';
+    if(input.value!==manualValue)input.value=manualValue;
+    input.hidden=selected!==OTHER;input.required=selected===OTHER;
 }
-else if (enabled && (value || forceManual)) {
-    sel.value = OTHER;
-    input.value = value || '';
+function refreshLocation(prev = locationValues(), manualIds = [], derive = true) {
+    let [st,di,ta,ci,pin]=prev;
+    ensureBundledGeo();
+    const source=activePinGeo||geo,stateList=activePinGeo?[...activePinGeo.keys()]:STATES;
+    if(activePinGeo)st=matchingOrSingle(st,stateList);else if(!stateList.includes(st))st='';
+    locationOptions('state',stateList,'SELECT STATE',st,true,false);
+    const districts=source.get(st),districtList=districts?[...districts.keys()]:[];
+    if(activePinGeo){di=matchingOrSingle(di,districtList);manualIds=manualIds.filter(x=>x!=='district');}
+    setLocSelect('district',districtList,'SELECT DISTRICT',di,!!st,manualIds.includes('district'));
+    if(activePinGeo)locationOptions('district',districtList,'SELECT DISTRICT',di,!!st,false);
+    const talukas=districts?districts.get(locValue('district')):null,talukaList=talukas?[...talukas.keys()].filter(x=>x!=='NOT AVAILABLE'):[];
+    if(activePinGeo&&!manualIds.includes('taluka'))ta=matchingOrSingle(ta,talukaList);
+    setLocSelect('taluka',talukaList,'SELECT TALUKA',ta,!!locValue('district'),manualIds.includes('taluka'));
+    let cities=talukas?talukas.get(locValue('taluka')):null;
+    if(talukas&&locValue('taluka')&&talukas.has('NOT AVAILABLE')){
+        const merged=new Map();for(const map of [cities,talukas.get('NOT AVAILABLE')])if(map)for(const [city,pins] of map){if(!merged.has(city))merged.set(city,new Set());for(const p of pins)merged.get(city).add(p);}cities=merged;
+    }
+    const cityList=cities?[...cities.keys()].filter(x=>x!=='NOT AVAILABLE'):[];
+    if(activePinGeo&&!manualIds.includes('city'))ci=matchingOrSingle(ci,cityList);
+    setLocSelect('city',cityList,'SELECT CITY / VILLAGE',ci,!!locValue('taluka'),manualIds.includes('city'));
+    $('pincode').readOnly=false;
+    if(!activePinGeo&&!pinLookupPending&&derive){const pins=locValue('city')&&cities?cities.get(locValue('city')):null;setDerivedPin(pins||[],pin);}
+    else {if($('pincode').value!==(pin||''))$('pincode').value=pin||'';$('pinChoices').hidden=true;$('pinChoices').disabled=true;$('selectLocationFirst').hidden=!(pin||st);}
 }
-else {
-    sel.value = '';
-    input.value = '';
-} input.hidden = sel.value !== OTHER; input.required = sel.value === OTHER; }
-function refreshLocation(prev = locationValues(), manualIds = []) { const [s, d, t, c, p] = prev; $('state').value = s; const districtMap = geo.get(s); setLocSelect('district', districtMap ? [...districtMap.keys()] : [], 'SELECT DISTRICT', d, !!s, manualIds.includes('district')); const talukaMap = districtMap === null || districtMap === void 0 ? void 0 : districtMap.get(locValue('district')); setLocSelect('taluka', talukaMap ? [...talukaMap.keys()] : [], 'SELECT TALUKA', t, !!locValue('district'), manualIds.includes('taluka')); const cities = talukaMap === null || talukaMap === void 0 ? void 0 : talukaMap.get(locValue('taluka')); setLocSelect('city', cities ? [...cities.keys()] : [], 'SELECT CITY / VILLAGE', c, !!locValue('taluka'), manualIds.includes('city')); const pins = sort([...((cities === null || cities === void 0 ? void 0 : cities.get(locValue('city'))) || [])]); const choices = $('pinChoices'); choices.classList.toggle('hide', pins.length <= 1); fill('pinChoices', pins, 'SELECT PINCODE', p); $('pincode').readOnly = pins.length > 0; $('pincode').value = pins.length === 1 ? pins[0] : pins.length > 1 ? (pins.includes(p) ? p : '') : p || ''; $('pinHint').textContent = pins.length > 1 ? 'Select the correct PIN from the dropdown.' : pins.length === 1 ? 'Automatically filled from the location master.' : 'Enter the correct six-digit PIN if not available in the master.'; }
-function setGeo(data, source, merge = false) { invalidatePrepared(); const prev = locationValues(); if (merge) {
-    for (const [st, ds] of data.map)
-        for (const [di, ts] of ds)
-            for (const [ta, cs] of ts)
-                for (const [ci, ps] of cs)
-                    for (const p of ps)
-                        addGeo(geo, st, di, ta, ci, p);
+function refreshGeoWhenSafe(){
+    if(activePinGeo||pinLookupPending)return;
+    const el=document.activeElement;
+    const refresh=()=>{if(!activePinGeo&&!pinLookupPending){refreshLocation(locationValues());refreshMandatoryErrors();}};
+    if(el&&['district','taluka','city','districtManual','talukaManual','cityManual','pincode','pinChoices'].includes(el.id))el.addEventListener('blur',refresh,{once:true});else refresh();
 }
-else
-    geo = data.map; refreshLocation(prev); statusLoc(`${data.count.toLocaleString('en-IN')} locality/PIN combinations loaded from ${source}.${data.skipped ? ' ' + data.skipped + ' invalid/unmapped rows skipped.' : ''} Coverage depends on the source; use manual entry for missing places.`); }
-const refUrls = ['https://raw.githubusercontent.com/sathishkvn1/AllIndiaPincodeDirectory/main/all-india-pincode-html-csv-Ver-2026.csv', 'https://raw.githubusercontent.com/saravanakumargn/All-India-Pincode-Directory/master/all-india-pincode-html-csv.csv'];
+function setGeo(data, source, merge = false) {
+    invalidatePrepared();ensureBundledGeo();
+    if(merge){for(const [st,ds] of data.map)for(const [di,ts] of ds)for(const [ta,cs] of ts)for(const [ci,ps] of cs)for(const p of ps)addGeo(geo,st,di,ta,ci,p);}
+    else {geo=data.map;bundledGeoReady=false;ensureBundledGeo();}
+    refreshGeoWhenSafe();
+    statusLoc(`${data.count.toLocaleString('en-IN')} locality/PIN combinations loaded from ${source}.${data.skipped?' '+data.skipped+' invalid/unmapped rows skipped.':''} Select the locality to fill its PIN. Coverage depends on the source; use manual entry for missing places.`);
+    updatePinCoverage();
+}
+
+const refUrls = ['https://raw.githubusercontent.com/sathishkvn1/AllIndiaPincodeDirectory/main/all-india-pincode-html-csv-Ver-2026.csv', 'https://raw.githubusercontent.com/dropdevrahul/pincodes-india/main/pincode.csv', 'https://raw.githubusercontent.com/saravanakumargn/All-India-Pincode-Directory/master/all-india-pincode-html-csv.csv'];
 let geoRequest = 0, geoAttempted = false, geoController = null, pinRequest = 0;
 async function fetchPublic(url, timeout = 18000, kind = 'text', controller = null) { const ctrl = controller || new AbortController(), timer = setTimeout(() => ctrl.abort(), timeout); try {
     const res = await fetch(url, { signal: ctrl.signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
@@ -596,7 +754,9 @@ async function loadLocations() { if (referenceBusy)
             const text = await fetchPublic(url, 25000, 'text', geoController);
             if (token !== geoRequest)
                 return;
-            setGeo(locationFromCSV(text), 'public postal directory', true);
+            const loaded=locationFromCSV(text); localPinMaster=loaded.map; pinCache.clear(); localPinMasterSource='Public postal directory';
+            setGeo(loaded, 'public postal directory', true);
+            pinMasterStore(text,localPinMasterSource);
             return;
         }
         catch (e) {
@@ -607,7 +767,7 @@ async function loadLocations() { if (referenceBusy)
 }
 catch (e) {
     if (token === geoRequest)
-        statusLoc('Online directory unavailable. Select Other - Enter Manually, look up a PIN, or import an approved CSV.', true);
+        statusLoc('Online directory unavailable. Use the available locality options, enter the PIN directly, or import an approved location CSV under Reference data setup.', true);
 }
 finally {
     if (token === geoRequest) {
@@ -616,27 +776,45 @@ finally {
         geoController = null;
     }
 } }
-$('loadLocations').onclick = loadLocations;
-for (const [index, id] of ['state', 'district', 'taluka', 'city'].entries()) {
-    $(id).addEventListener('change', () => { pinRequest++; const v = locationValues(), manualIds = ['district', 'taluka', 'city'].slice(0, index).filter(k => $(k).value === OTHER); if (id !== 'state' && $(id).value === OTHER)
-        manualIds.push(id); for (let i = index + 1; i < v.length; i++)
-        v[i] = ''; refreshLocation(v, manualIds); if (id === 'state' && v[0] && !geo.has(v[0]) && !geoAttempted)
-        loadLocations(); });
-    if (id !== 'state')
-        $(id + 'Manual').addEventListener('change', () => { const v = locationValues(), manualIds = ['district', 'taluka', 'city'].slice(0, index).filter(k => $(k).value === OTHER); for (let i = index + 1; i < v.length; i++)
-            v[i] = ''; refreshLocation(v, manualIds); });
+$('loadLocations').onclick=loadLocations;
+$('selectLocationFirst').onclick=()=>{resetPinLookup();$('pincode').value='';refreshLocation(['','','','','']);invalidatePrepared();refreshMandatoryErrors();};
+$('pinChoices').addEventListener('change',()=>{const p=$('pinChoices').value;if(p&&!pinValid(p))return;pinOrigin='location';pinLookupValue=p;$('pincode').value=p;pinStatus(p?'PIN Code selected from matching postal records.':'Select the correct PIN code.','ok');invalidatePrepared();refreshMandatoryErrors();});
+for(const [index,id] of ['state','district','taluka','city'].entries()){
+    $(id).addEventListener('change',()=>{
+        const v=locationValues(),manualIds=['district','taluka','city'].slice(0,index).filter(k=>$(k).value===OTHER);
+        if(id!=='state'&&$(id).value===OTHER)manualIds.push(id);
+        for(let i=index+1;i<4;i++)v[i]='';
+        if(!activePinGeo&&pinOrigin==='location')v[4]='';
+        refreshLocation(v,manualIds);invalidatePrepared();refreshMandatoryErrors();
+        if(id==='state'&&v[0]&&!activePinGeo&&!embeddedPinDirectory.complete&&!localPinMaster&&!geoAttempted)loadLocations();
+    });
+    if(id!=='state'&&index<3)$(id+'Manual').addEventListener('input',()=>{
+        const next=['state','district','taluka','city'][index+1];
+        const source=activePinGeo||geo,ds=source.get($('state').value),ts=ds&&ds.get(locValue('district'));
+        for(const child of ['state','district','taluka','city'].slice(index+1)){
+            let items=[];if(child==='city'&&id==='taluka'&&ts&&ts.has('NOT AVAILABLE'))items=[...ts.get('NOT AVAILABLE').keys()].filter(x=>x!=='NOT AVAILABLE');
+            setLocSelect(child,items,'SELECT '+(child==='city'?'CITY / VILLAGE':child.toUpperCase()),'',child===next&&!!locValue(id));
+        }
+        if(!activePinGeo&&pinOrigin==='location')setDerivedPin([], '');
+    });
+    if(id!=='state')$(id+'Manual').addEventListener('change',()=>{
+        const v=locationValues(),manualIds=['district','taluka','city'].filter(k=>$(k).value===OTHER);
+        for(let i=index+1;i<4;i++)v[i]='';if(!activePinGeo&&pinOrigin==='location')v[4]='';
+        refreshLocation(v,manualIds);invalidatePrepared();refreshMandatoryErrors();
+    });
 }
-$('pinChoices').addEventListener('change', () => { $('pincode').value = $('pinChoices').value; });
+
 $('locationFile').onchange = async (e) => { const f = e.target.files[0]; if (!f)
     return; try {
-    const data = locationFromCSV(await fileRead(f, true));
+    const text=await fileRead(f,true),data=locationFromCSV(text); localPinMaster=data.map; pinCache.clear(); localPinMasterSource=f.name;
     geoRequest++;
-    pinRequest++;
     geoController === null || geoController === void 0 ? void 0 : geoController.abort();
     referenceBusy = false;
     geoAttempted = true;
     $('loadLocations').disabled = false;
     setGeo(data, f.name);
+    pinMasterStore(text,f.name);
+    if(pinOrigin==='entered'&&pinValid($('pincode').value)) onPinEdited(true);
 }
 catch (err) {
     statusLoc(err.message, true);
@@ -644,29 +822,118 @@ catch (err) {
 finally {
     e.target.value = '';
 } };
-$('findPin').onclick = async () => { const pin = $('lookupPin').value, status = $('lookupStatus'); if (!/^[1-9][0-9]{5}$/.test(pin)) {
-    status.textContent = 'Enter a valid six-digit PIN.';
-    return;
-} const token = ++pinRequest; status.textContent = 'Looking up the postal directory...'; $('findPin').disabled = true; try {
-    const csv = await fetchPublic('https://raw.githubusercontent.com/IndiaPost/pin/master/api/v01/csv/' + pin + '.csv', 12000);
-    if (token !== pinRequest)
-        return;
-    const data = locationFromCSV(csv);
-    setGeo(data, 'India Post public PIN directory', true);
-    const sts = [...data.map.keys()];
-    if (sts.length === 1) {
-        const st = sts[0], ds = data.map.get(st), di = ds.size === 1 ? [...ds.keys()][0] : '', ts = ds.get(di), ta = (ts === null || ts === void 0 ? void 0 : ts.size) === 1 ? [...ts.keys()][0] : '', cs = ts === null || ts === void 0 ? void 0 : ts.get(ta), ci = (cs === null || cs === void 0 ? void 0 : cs.size) === 1 ? [...cs.keys()][0] : '';
-        refreshLocation([st, di, ta, ci, ci ? pin : '']);
+// Input/change both work on iPhone Safari; debouncing avoids duplicate requests.
+// Only the public six-digit postal code is sent, never KYC or account data.
+// Source data is normalized only after matching the exact PIN. Never guess from a prefix.
+function pinRowsData(rows, pin) {
+    const result=new Map(); let count=0;
+    if (!Array.isArray(rows)) throw Error('Invalid postal response');
+    for (const row of rows) {
+        if (!Array.isArray(row) || row.length<2) continue;
+        let st=normalizeState(row[0]),di=U(row[1]),ta=U(row[2]),ci=U(row[3]);
+        if (!STATES.includes(st)||!di||['NA','N/A','NULL','NONE','-','NIL'].includes(di)) continue;
+        if (!ta||['NA','N/A','NULL','NONE','-','NIL'].includes(ta)) ta='NOT AVAILABLE';
+        ci=ci.replace(/\s+(B\.?\s*O\.?|S\.?\s*O\.?|H\.?\s*O\.?)$/i,'').trim();
+        if (!result.has(st)) result.set(st,new Map());
+        const districts=result.get(st); if(!districts.has(di)) districts.set(di,new Map());
+        if(ci&&addGeo(result,st,di,ta,ci,pin))count++;
+        else if(!ci)count++;
     }
-    status.textContent = 'PIN found. Check the location and select the matching city/village from the dropdown.';
+    if(!count)throw Error('No verified State/District found');
+    return {map:result,count,skipped:0};
 }
-catch (e) {
-    if (token === pinRequest)
-        status.textContent = 'PIN lookup unavailable or not found. Use the main dropdowns, manual entries, or import an approved CSV.';
+function pinJSONData(payload,pin) {
+    const rows=[];
+    if(payload&&payload.pin===pin&&Array.isArray(payload.rows))return pinRowsData(payload.rows,pin);
+    for(const group of (Array.isArray(payload)?payload:[payload])) {
+        if(!group||U(group.Status)!=='SUCCESS'||!Array.isArray(group.PostOffice))continue;
+        for(const row of group.PostOffice){if(row.Pincode&&String(row.Pincode)!==pin)continue;rows.push([row.State,row.District,row.Block||row.Taluk||row.Taluka,row.Name]);}
+    }
+    return pinRowsData(rows,pin);
 }
-finally {
-    $('findPin').disabled = false;
-} };
+function pinStaticJSONData(payload,pin){
+    if(!payload||!Array.isArray(payload.offices))throw Error('Invalid directory response');
+    return pinRowsData(payload.offices.filter(r=>!r.pincode||String(r.pincode)===pin).map(r=>[r.state||payload.state,r.district||payload.district,r.taluk||r.taluka||r.block,r.officeName]),pin);
+}
+function pinStatus(text,state) {
+    const e=$('lookupStatus');e.textContent=text;e.className='hint'+(state==='error'?' pin-error':state==='ok'?' pin-success':'');
+    $('findPin').hidden=state!=='error'||!pinValid($('pincode').value);$('findPin').disabled=pinLookupPending;
+    $('pinField').setAttribute('aria-busy',String(pinLookupPending));$('selectLocationFirst').hidden=!(pinLookupPending||activePinGeo||$('pincode').value||$('state').value);
+}
+function applyPinData(data,pin,token,source) {
+    if(token!==pinRequest||$('pincode').value!==pin)return;
+    activePinGeo=data.map;pinLookupPending=false;pinLookupAbort=null;
+    pinCache.set(pin,{data,source});if(pinCache.size>50)pinCache.delete(pinCache.keys().next().value);
+    refreshLocation([...(pinPreferredLocation.length?pinPreferredLocation.slice(0,4):['','','','']),pin],[],false);pinPreferredLocation=[];
+    const st=$('state').value,di=locValue('district');
+    pinStatus(st&&di?'State and District filled: '+st+' / '+di+'. Check Taluka and City / Village. ('+source+')':'PIN found. More than one State or District is listed; choose the correct match. ('+source+')','ok');
+    invalidatePrepared();refreshMandatoryErrors();
+}
+function pinFromLocal(pin) {
+    const saved=pinCache.get(pin);if(saved)return saved;
+    if(localPinMaster){const d=filterGeoByPin(localPinMaster,pin);if(d.count)return {data:d,source:localPinMasterSource||'PIN master'};}
+    const built=embeddedPinDirectory.rows&&embeddedPinDirectory.rows[pin];
+    if(built){try{return {data:pinRowsData(built,pin),source:embeddedPinDirectory.complete?'Bundled PIN master':'Bundled postal reference'};}catch(e){}}
+    if(geo.size){const d=filterGeoByPin(geo,pin);if(d.count)return {data:d,source:'Loaded PIN master'};}
+    return null;
+}
+// Every request has its own timeout. The first valid response wins. A blocked
+// source cannot cancel another source, and an old PIN cannot overwrite a new one.
+function firstPinResponse(tasks){return new Promise((resolve,reject)=>{let remaining=tasks.length;if(!remaining)return reject(Error('No postal sources'));for(const task of tasks)Promise.resolve().then(task).then(resolve,()=>{remaining--;if(!remaining)reject(Error('All postal services unavailable'));});});}
+async function lookupEnteredPin(pin,token){
+    if(token!==pinRequest||$('pincode').value!==pin)return;
+    const current=()=>token===pinRequest&&$('pincode').value===pin;
+    const ctl={controllers:[],abort:function(){for(const c of this.controllers)c.abort();}};pinLookupAbort=ctl;
+    async function get(url,kind,convert,source,delay=0,timeout=6500){
+        if(delay)await new Promise(r=>setTimeout(r,delay));
+        if(!current()||!pinLookupPending)throw Error('Superseded');
+        const c=new AbortController();ctl.controllers.push(c);
+        const raw=await fetchPublic(url,timeout,kind,c);
+        if(!current())throw Error('Superseded');
+        return {data:convert(raw),source};
+    }
+    try{
+        const local=pinFromLocal(pin);if(local){applyPinData(local.data,pin,token,local.source);return;}
+        const csv=raw=>{const d=filterGeoByPin(locationFromCSV(raw).map,pin);if(!d.count)throw Error('PIN not present');return d;};
+        const sameSite=/^https?:$/.test(location.protocol);
+        const tasks=[];
+        // On Vercel the first request stays on the form's own origin. External
+        // fallbacks start later, so a working same-origin lookup needs no third-party browser request.
+        if(sameSite)tasks.push(()=>get('/api/pincode?pin='+pin,'json',r=>pinJSONData(r,pin),'Website PIN service',0,7000));
+        const lag=sameSite?1500:0;
+        tasks.push(()=>get('https://raw.githubusercontent.com/IndiaPost/pin/master/api/v01/csv/'+pin+'.csv','text',csv,'IndiaPost CSV',lag));
+        tasks.push(()=>get('https://api.postalpincode.in/pincode/'+pin,'json',r=>pinJSONData(r,pin),'Postal PIN API',lag));
+        tasks.push(()=>get('https://cdn.jsdelivr.net/gh/IndiaPost/pin@master/api/v01/csv/'+pin+'.csv','text',csv,'Postal CSV mirror',lag+400));
+        tasks.push(()=>get('https://AkshaySanmukhani.github.io/india-pincode-api/pincodes/'+pin+'.json','json',r=>pinStaticJSONData(r,pin),'Postal reference mirror',lag+400));
+        const found=await firstPinResponse(tasks);if(current())applyPinData(found.data,pin,token,found.source);
+    }catch(e){
+        if(!current())return;
+        const local=pinFromLocal(pin);if(local){applyPinData(local.data,pin,token,local.source);return;}
+        pinLookupPending=false;pinLookupAbort=null;activePinGeo=null;
+        refreshLocation([...(pinPreferredLocation.length?pinPreferredLocation.slice(0,4):['','','','']),pin],[],false);pinPreferredLocation=[];
+        pinStatus('PIN '+pin+' is not in the available offline master and online lookup did not return a match. Open the approved HTTPS link directly in Chrome or Safari (not Web content preview), retry, or select the verified location manually. For offline coverage, import the public PIN master under Reference data setup.','error');refreshMandatoryErrors();
+    }finally{ctl.abort();if(pinLookupAbort===ctl)pinLookupAbort=null;}
+}
+function onPinEdited(force){
+    const el=$('pincode'),pin=el.value.replace(/[^0-9]/g,'').slice(0,6);if(el.value!==pin)el.value=pin;
+    if(!force&&pin===pinLookupValue)return;
+    const previous=activePinGeo&&pin!==pinLookupValue?['','','','']:locationValues().slice(0,4);
+    clearTimeout(pinLookupTimer);if(pinLookupAbort)pinLookupAbort.abort();pinLookupAbort=null;
+    const token=++pinRequest;pinLookupValue=pin;activePinGeo=null;pinLookupPending=pinValid(pin);pinOrigin=pin?'entered':'none';pinPreferredLocation=previous;
+    refreshLocation([...previous,pin],[],false);
+    if(!pinValid(pin)){pinStatus(pin.length===6?'Enter a valid six-digit PIN.':'Enter the six-digit PIN or select the location to auto-fill it.',pin.length===6?'error':'');refreshMandatoryErrors();return;}
+    const local=pinFromLocal(pin);if(local){applyPinData(local.data,pin,token,local.source);return;}
+    pinStatus('Finding State and District for PIN '+pin+'...','');pinLookupTimer=setTimeout(()=>lookupEnteredPin(pin,token),150);
+}
+
+// Safari AutoFill and native keyboard can deliver change/blur without keyup.
+for(const ev of ['input','change','compositionend','keyup','blur'])$('pincode').addEventListener(ev,()=>onPinEdited(false));
+window.addEventListener('pageshow',()=>onPinEdited(false));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)onPinEdited(false);});
+// Safety net for iOS postal-code AutoFill that sets value without an input event.
+setInterval(()=>{if(!document.hidden&&$('pincode').value!==pinLookupValue)onPinEdited(false);},400);
+$('findPin').onclick=()=>onPinEdited(true);
+
 const bankKey = s => U(s).replace(/&/g, ' AND ').replace(/^THE\s+/, '').replace(/\bPVT\b\.?/g, 'PRIVATE').replace(/\b(?:LIMITED|LTD)\b/g, '').replace(/[^A-Z0-9]/g, '');
 const typeKey = s => { const h = head(s); return Object.keys(TYPES).find(k => [head(k), head(TYPES[k])].includes(h)) || ({ 'PSB': 'PUBLIC SECTOR BANKS', 'SFB': 'SMALL FINANCE BANKS', 'RRB': 'REGIONAL RURAL BANKS', 'LAB': 'LOCAL AREA BANKS', 'PB': 'PAYMENTS BANKS', 'COOPERATIVEBANK': 'CO-OPERATIVE BANKS', 'NBFC': 'SELECTED NBFC / HFC', 'MFI': 'SELECTED MICROFINANCE' }[h] || ''); };
 const validIFSC = s => /^[A-Z]{4}0[A-Z0-9]{6}$/.test(s);
@@ -1213,10 +1480,17 @@ function bindPhotoControls() {
     for (const [key] of photoDefs) {
         for (const suffix of ['Camera', 'Upload']) {
             const input = $(key + suffix);
-            input.addEventListener('click', function () { this.value = ''; });
-            input.addEventListener('change', function () { const f = this.files && this.files[0]; if (!f)
-                return; if (activeCamera)
-                closeLiveCamera(false); attachPhoto(key, f); });
+            // Do not cancel or mutate a native file chooser during its opening tap.
+            function selected() {
+                const f = input.files && input.files[0];
+                if (!f) return;
+                if (activeCamera) closeLiveCamera(false);
+                // Keep a reference to the File; clear only after selection, for re-taking.
+                attachPhoto(key, f);
+                input.value = '';
+            }
+            input.addEventListener('change', selected);
+            input.addEventListener('input', selected);
         }
         const live = $(key + 'Live');
         live.disabled = false;
@@ -1358,13 +1632,13 @@ $('compatMessage').textContent = !window.isSecureContext || location.protocol ==
 function fileRead(file, asText = false) { if (asText && typeof file.text === 'function')
     return file.text(); if (!asText && typeof file.arrayBuffer === 'function')
     return file.arrayBuffer(); return new Promise((resolve, reject) => { const r = new FileReader(); r.onload = () => resolve(r.result); r.onerror = () => reject(r.error || Error('Cannot read file.')); asText ? r.readAsText(file) : r.readAsArrayBuffer(file); }); }
-function removePhoto(key) { invalidatePrepared(); photoVersions.set(key, (photoVersions.get(key) || 0) + 1); photoPending.delete(key); const old = photoData.get(key); if (old)
+function removePhoto(key) { $(key + 'Info').classList.remove('photo-attached','photo-failed'); invalidatePrepared(); photoVersions.set(key, (photoVersions.get(key) || 0) + 1); photoPending.delete(key); const old = photoData.get(key); if (old)
     URL.revokeObjectURL(old.url); photoData.delete(key); const img = $(key + 'Preview'); img.removeAttribute('src'); img.style.display = 'none'; $(key + 'Info').textContent = 'No photo selected.'; $(key + 'Delete').disabled = true; }
-async function attachPhoto(key, file) { if (!(file.type || '').startsWith('image/') && !/\.(jpe?g|png|webp|heic|heif|gif|bmp|avif)$/i.test(file.name)) {
-    $(key + 'Info').textContent = 'Select an image file.';
+async function attachPhoto(key, file) { if (!file.size) { $(key + 'Info').textContent = 'The image is empty. Please retake or select another photo.'; $(key + 'Info').classList.add('photo-failed'); return; } if (!(file.type || '').startsWith('image/') && !/\.(jpe?g|png|webp|heic|heif|gif|bmp|avif)$/i.test(file.name)) {
+    $(key + 'Info').textContent = 'Select an image file.'; $(key + 'Info').classList.add('photo-failed');
     return;
 } if (file.size > 20 * 1024 * 1024) {
-    $(key + 'Info').textContent = 'Image exceeds 20 MB. Select a smaller image.';
+    $(key + 'Info').textContent = 'Image exceeds 20 MB. Select a smaller image.'; $(key + 'Info').classList.add('photo-failed');
     return;
 } removePhoto(key); const version = photoVersions.get(key); photoPending.add(key); $(key + 'Delete').disabled = false; $(key + 'Info').textContent = 'Preparing image...'; try {
     const url = URL.createObjectURL(file);
@@ -1380,7 +1654,7 @@ async function attachPhoto(key, file) { if (!(file.type || '').startsWith('image
     } };
     img.src = url;
     img.style.display = 'block';
-    $(key + 'Info').textContent = 'Attached: ' + file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
+    $(key + 'Info').classList.add('photo-attached'); $(key + 'Info').textContent = (key === 'shop' ? 'Selfie attached successfully: ' : 'Attached: ') + file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
     if (typeof refreshMandatoryErrors === 'function')
         refreshMandatoryErrors();
     if (key === 'shop' && !gps && !gpsPending) {
@@ -1392,7 +1666,7 @@ async function attachPhoto(key, file) { if (!(file.type || '').startsWith('image
     }
 }
 catch (e) {
-    $(key + 'Info').textContent = 'Unable to attach image. ' + e.message;
+    $(key + 'Info').textContent = 'Unable to attach image. ' + e.message; $(key + 'Info').classList.add('photo-failed');
 }
 finally {
     if (photoVersions.get(key) === version)
@@ -1567,7 +1841,8 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && !g
 const fields = [['Date', 'date'], ['Name', 'name'], ['Upline Users', 'upline'], ['Firm Name', 'firm'], ['Mobile No.', 'mobile'], ['WhatsApp No.', 'whatsapp'], ['Email ID', 'email'], ['State', 'state'], ['District', 'district'], ['Taluka', 'taluka'], ['City', 'city'], ['Pincode', 'pincode'], ['Full Address', 'address'], ['Shop Address', 'shopAddress'], ['Shop Selfie', '@shop'], ['Latitude', 'latitude'], ['Longitude', 'longitude'], ['Aadhar Number', 'aadhaar'], ['Aadhar Front', '@aadhaarFront'], ['Aadhar Back', '@aadhaarBack'], ['PAN Number', 'pan'], ['PAN Front', '@panFront'], ['PAN Back', '@panBack'], ['Other Document Name/Number', 'otherDoc'], ['Other Document 1', '@other1'], ['Other Document 2', '@other2'], ['Bank Type', 'bankType'], ['Bank Name', 'bank'], ['Account Number', 'account'], ['Bank Branch State', 'bankState'], ['Bank Branch', 'branch'], ['IFSC Code', 'ifsc']];
 function notify(msg, error = false) { const e = $('message'); e.textContent = msg; e.style.display = 'block'; e.classList.toggle('error', error); }
 // v28: require every saved form field except the three Other Document columns.
-const mandatoryFields = [...fields.filter(([, id]) => !['otherDoc', '@other1', '@other2'].includes(id)).flatMap(f => f[1] === 'account' ? [f, ['Re-enter Bank Account No.', 'accountConfirm']] : [f]), ['Agent Code', 'agentCode'], ['Agent Name', 'agentName'], ['Consent Confirmation', 'consent']].map(([label, id]) => [id === 'city' ? 'City / Village' : id === 'branch' ? 'Bank Branch Name' : label, id]);
+const validationFields = fields;
+const mandatoryFields = [...validationFields.filter(([, id]) => !['otherDoc', '@other1', '@other2'].includes(id)).flatMap(f => f[1] === 'account' ? [f, ['Re-enter Bank Account No.', 'accountConfirm']] : [f]), ['Agent Code', 'agentCode'], ['Agent Name', 'agentName'], ['Consent Confirmation', 'consent']].map(([label, id]) => [id === 'city' ? 'City / Village' : id === 'branch' ? 'Bank Branch Name' : label, id]);
 const fieldRank = new Map(mandatoryFields.map(([, id], i) => [id, i]));
 function fieldAnchor(id) { if (id.startsWith('@'))
     return $(id.slice(1) + 'Slot').querySelector('.photo'); if (id === 'date')
@@ -1581,8 +1856,7 @@ function fieldTarget(id) { if (id.startsWith('@')) {
 } if (id === 'date')
     return $('dateChoice'); if (['latitude', 'longitude'].includes(id))
     return $('gpsButton'); if (['district', 'taluka', 'city', 'bank', 'branch'].includes(id) && $(id).value === OTHER)
-    return $(id + 'Manual'); if (id === 'pincode' && !$('pinChoices').classList.contains('hide'))
-    return $('pinChoices'); if (id === 'agentName')
+    return $(id + 'Manual'); if(id==='pincode'&&!$('pinChoices').hidden)return $('pinChoices'); if (id === 'agentName')
     return $('agentCode'); return $(id); }
 function missingField(id) { if (id.startsWith('@'))
     return !photoData.has(id.slice(1)); if (id === 'date')
@@ -1592,7 +1866,7 @@ function missingField(id) { if (id.startsWith('@'))
     return !branchName().trim(); if (['district', 'taluka', 'city'].includes(id))
     return !locValue(id).trim(); if (['latitude', 'longitude'].includes(id))
     return !gps || !String($(id).value).trim(); return !String($(id).value).trim(); }
-function fieldIssue(label, id) { if (missingField(id))
+function fieldIssue(label, id) { if (id === 'pincode' && pinLookupPending) return 'PIN lookup in progress. Please wait for State and District.'; if (id === 'pincode' && $('pincode').value && !pinValid($('pincode').value)) return 'Enter a valid six-digit PIN.'; if (missingField(id))
     return label + ' is mandatory'; if (id === 'pan' && !isValidPan($(id).value))
     return 'Enter valid PAN No'; if (id === 'accountConfirm' && !accountsMatch())
     return 'Bank account numbers do not match.'; if (id.startsWith('@') || id === 'date' || id === 'consent' || ['latitude', 'longitude', 'district', 'taluka', 'city', 'bank', 'branch'].includes(id))
@@ -1653,10 +1927,9 @@ function targetRank(el) { var _a, _b; if (!(el instanceof Element))
         return fieldRank.get('branch');
     return fieldRank.get(id);
 } if (['dateChoice', 'dateYear', 'dateMonth', 'dateDay'].includes(id))
-    return fieldRank.get('date'); if (['lookupPin', 'findPin'].includes(id))
-    return fieldRank.get('state'); if (['districtManual', 'talukaManual', 'cityManual', 'bankManual', 'branchManual'].includes(id))
-    return fieldRank.get(id.replace('Manual', '')); if (id === 'pinChoices')
-    return fieldRank.get('pincode'); if (['gpsButton', 'gpsCheck', 'clearGPS'].includes(id))
+    return fieldRank.get('date'); if (id === 'findPin')
+    return fieldRank.get('pincode'); if (['districtManual', 'talukaManual', 'cityManual', 'bankManual', 'branchManual'].includes(id))
+    return fieldRank.get(id.replace('Manual', '')); if (['gpsButton', 'gpsCheck', 'clearGPS'].includes(id))
     return fieldRank.get('latitude'); if (id === 'bankSearch')
     return fieldRank.get('bank'); if (['branchSearch', 'searchBranches', 'reloadBranches', 'manualBranchBtn', 'testBranchAPI', 'lookupIFSC'].includes(id))
     return fieldRank.get('branch'); if (id === 'agentRetry')
@@ -1689,11 +1962,11 @@ function openChecklistSectionFor(el) { const panel = el && el.closest('.checklis
     window.reliveOpenSection(panel, true);
 } }
 $('toggleChecklistLayout').onclick = () => { const form = $('agentForm'), horizontal = form.classList.toggle('horizontal-tabs'), btn = $('toggleChecklistLayout'); btn.setAttribute('aria-pressed', String(!horizontal)); btn.textContent = horizontal ? 'Switch to full-width sections' : 'Switch to horizontal Excel view'; };
-// v38 strict progression. Intercept ONLY invalid navigation. Valid native pickers,
+// v44 strict progression. Intercept ONLY invalid navigation. Valid native pickers,
 // keyboard input, camera permissions and scrolling use the browser's normal behavior.
 const checklistSteps = Array.from(mandatoryForm.querySelectorAll('.checklist-section'));
-const checklistStartIds = ['date','state','aadhaar','bankType','agentCode','consent'];
-function stepIssue(index) { return firstFieldIssue(fieldRank.get(checklistStartIds[index])); }
+const checklistStartIds = ['date','state','aadhaar','bankType','consent'];
+function stepIssue(index) { return isAdminReview() ? null : firstFieldIssue(fieldRank.get(checklistStartIds[index])); }
 function goChecklistStep(index, allowClose) {
     if (!Number.isInteger(index) || index < 0 || index > checklistSteps.length) return;
     const issue=stepIssue(index);
@@ -1711,8 +1984,17 @@ function goChecklistStep(index, allowClose) {
 }
 function eventControl(e) { return e.target instanceof Element ? e.target.closest('input,select,textarea,button,label') : null; }
 function progressionIssue(e) {
-    if(mandatoryRedirect) return null;
+    if(mandatoryRedirect || isAdminReview()) return null;
     const control=eventControl(e); if(!control) return null;
+    // A selfie can be captured within the unlocked Area step without losing native
+    // Safari user activation. All required address fields, the selfie and GPS
+    // are still checked before leaving the step, exporting or saving.
+    if(control.closest('#shopSlot') && control.closest('.checklist-section[open]')) return null;
+    const target=control.matches('label[for]')?$(control.htmlFor)||control:control,id=target.id;
+    // Allow starting the Area section in either direction, while still enforcing all mandatory fields before leaving it.
+    if(['pincode','findPin','selectLocationFirst'].includes(id))return firstFieldIssue(fieldRank.get('state'));
+    if(id==='pinChoices')return firstFieldIssue(fieldRank.get('pincode'));
+    if(pinLookupPending&&['state','district','taluka','city','districtManual','talukaManual','cityManual'].includes(id))return firstFieldIssue(fieldRank.get('state'))||{id:'pincode',msg:'PIN lookup in progress. Please wait for State and District.'};
     const rank=targetRank(control); if(rank===null || rank===undefined) return null;
     return firstFieldIssue(rank);
 }
@@ -1732,12 +2014,14 @@ mandatoryForm.addEventListener('click',function(e){
 // Do not intercept a valid tap or swipe on a section, camera, or input.
 mandatoryForm.addEventListener(window.PointerEvent?'pointerdown':'mousedown',function(e){
     const control=eventControl(e);if(!control || !control.matches('input,select,textarea,label'))return;
+    if(control.closest('.photo'))return;
     const issue=progressionIssue(e);if(issue)blockAttempt(e,issue,false);
 },true);
 // Keyboard/assistive technology focus, plus beforeinput fallback for iOS keyboards.
 mandatoryForm.addEventListener('focusin',function(e){
     if(mandatoryRedirect)return;const control=eventControl(e);
     if(!control || !control.matches('input,select,textarea'))return;
+    if(control.closest('.photo'))return;
     const issue=progressionIssue(e);if(!issue)return;
     mandatoryRedirect=true;try{control.blur();}finally{mandatoryRedirect=false;}
     blockAttempt(e,issue,false);
@@ -1964,6 +2248,7 @@ $('saveDetails').onclick = async () => { if (configRestoring) {
     return;
 } if (exporting)
     return; try {
+    if (!cloudConfigured) { notify('Central saving is not configured. Use Prepare Excel with images or ZIP to export the checklist.', true); return; }
     cloudRequire();
 }
 catch (e) {
@@ -1991,18 +2276,18 @@ catch (e) {
 finally {
     formBusy(false);
 } };
-$('agentForm').addEventListener('submit', e => { e.preventDefault(); $('saveDetails').click(); });
+$('agentForm').addEventListener('submit', e => { e.preventDefault(); if (cloudConfigured) $('saveDetails').click(); else exportRecord(false); });
 $('exportZip').onclick = () => exportRecord(true);
 $('exportExcel').onclick = () => exportRecord(false);
 $('reset').onclick = () => { if (!confirm('Start a new entry? Current checklist fields, GPS and photos will be cleared. Agent code and name and all saved records will be retained.'))
     return; const code = $('agentCode').value; lastSavedSignature = ''; clearAllMandatoryErrors(); invalidatePrepared(); HTMLFormElement.prototype.reset.call($('agentForm')); updatePanFeedback(); updateAccountMatch(); for (const [key] of photoDefs)
     removePhoto(key); for (const el of $('agentForm').querySelectorAll('input,textarea,select'))
-    el.setCustomValidity(''); window.reliveCalendar.reset(); $('state').value = ''; refreshLocation(['', '', '', '', '']); $('bankType').value = ''; $('bank').value = ''; $('bankSearch').value = ''; $('bankManual').value = ''; $('bankState').value = ''; bankChanged(); clearGPS(); pinRequest++; $('lookupStatus').textContent = 'Use the dropdowns or look up a PIN online.'; $('agentCode').value = code; syncAgentLookup(); $('message').style.display = 'none'; window.reliveCloseSections(); };
+    el.setCustomValidity(''); window.reliveCalendar.reset(); resetPinLookup(); $('state').value = ''; refreshLocation(['', '', '', '', '']); $('bankType').value = ''; $('bank').value = ''; $('bankSearch').value = ''; $('bankManual').value = ''; $('bankState').value = ''; bankChanged(); clearGPS(); $('agentCode').value = code; syncAgentLookup(); $('message').style.display = 'none'; window.reliveCloseSections(); };
 bindPhotoControls();
 $('runtimeStatus').textContent = 'Starting form and recovering saved configuration...';
 // Agent Master: normal UI editing is password gated. Lookup data is intentionally local.
 const agentEmpty = { version: 1, id: '', revision: 0, salt: '', hash: '', rows: [] };
-function normalizeAgentCode(v) { return String(v == null ? '' : v).normalize('NFKC').toUpperCase().replace(/[\s\u00AD\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, ''); }
+function normalizeAgentCode(v) { v = String(v == null ? '' : v); if (typeof v.normalize === 'function') v = v.normalize('NFKC'); return v.toUpperCase().replace(/[\s\u00AD\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, ''); }
 function validAgentCode(v) { return /^[A-Z0-9]{1,40}$/.test(v); }
 function normAgentName(v) { return U(v).replace(/\s+/g, ' '); }
 function validAgentName(v) { return v.length > 0 && v.length <= 160 && /^[\p{L}\p{M} .'-]+$/u.test(v) && /\p{L}/u.test(v); }
@@ -2054,11 +2339,18 @@ catch (_a) {
     agentStorageOK = false;
     return null;
 } }
+function retainEmbeddedAgentRows(state) {
+    if (embeddedAgent.id || !embeddedAgent.rows.length) return state;
+    const rows = new Map(state.rows);
+    let changed = false;
+    for (const [code, name] of embeddedAgent.rows) if (!rows.has(code)) { rows.set(code, name); changed = true; }
+    return changed ? { ...state, rows: [...rows.entries()].sort((a,b) => a[0].localeCompare(b[0])) } : state;
+}
 function latestAgentState(base) {
     const keys = new Set([agentStorageKey, 'relive.agent.master.v9.setup', 'relive.agent.master.v7.setup', ...localKeys('relive.agent.master.v9.'), ...localKeys('relive.agent.master.v7.')]);
     const candidates = [base, ...[...keys].map(readAgentSnapshot).filter(x => x && x.id)];
     if (base.id)
-        return mergeMasterSnapshots(candidates, base);
+        return retainEmbeddedAgentRows(mergeMasterSnapshots(candidates, base));
     const active = localValue(agentActiveKey), ids = [...new Set(candidates.filter(x => x.rows.length).map(x => x.id).filter(Boolean))];
     // Never combine different master identities. Prefer the explicit saved active directory;
     // otherwise use the previous setup snapshot, or a single unambiguous saved directory.
@@ -2072,27 +2364,92 @@ function latestAgentState(base) {
         chosen = candidates.find(x => x.id === ids[0]);
     if (!chosen && !ids.length)
         chosen = candidates.find(x => x.id);
-    return chosen ? mergeMasterSnapshots(candidates, chosen) : base;
+    return retainEmbeddedAgentRows(chosen ? mergeMasterSnapshots(candidates, chosen) : base);
 }
 agentState = latestAgentState(embeddedAgent);
 let agentMap = new Map(agentState.rows), agentUnlocked = false, agentBusy = false, agentChanging = false, configRestoring = true;
+// V54: navigation-only privilege, tied to the existing local administrator session.
+let adminReviewRequested = false, adminReviewActive = false;
+function isAdminReview() { return adminReviewActive && agentUnlocked && !agentChanging && !configRestoring; }
+function renderAdminReview() {
+    const active = isAdminReview();
+    const button = $('adminReviewToggle');
+    button.disabled = configRestoring || agentBusy;
+    button.textContent = active ? 'Exit Admin Review / Lock' : 'Admin Review / Unlock';
+    $('adminReviewStatus').textContent = active ? 'ADMIN REVIEW ACTIVE: Open any section and check any field in any order. Save and export still require every mandatory field and valid details. Exit Admin Review before handing the device to an agent.' : 'Agent mode: mandatory fields must be completed in order. Unlock with the Agent Master administrator password to inspect any field directly.';
+    $('adminReviewPanel').style.borderColor = active ? '#126747' : '';
+}
+function startAdminReviewIfRequested() {
+    if (adminReviewRequested && agentUnlocked && !agentChanging && !configRestoring) {
+        adminReviewRequested = false;
+        adminReviewActive = true;
+        clearAllMandatoryErrors();
+        $('message').style.display = 'none';
+        $('adminReviewPanel').scrollIntoView({block:'start',behavior:'auto'});
+    }
+    renderAdminReview();
+}
+$('adminReviewToggle').onclick = function() {
+    if (configRestoring || agentBusy) return;
+    if (isAdminReview()) {
+        lockAgentMaster();
+        $('agentAdmin').open = false;
+        $('adminReviewPanel').scrollIntoView({block:'start'});
+        return;
+    }
+    refreshAgentState();
+    adminReviewRequested = true;
+    if (agentUnlocked && !agentChanging) { startAdminReviewIfRequested(); return; }
+    // Reuse the existing password gate. An unconfigured master must be set up by an administrator first.
+    $('agentAdmin').hidden = false;
+    $('agentAdmin').open = true;
+    showAgentGate();
+    gateMessage(agentState.hash ? 'Enter the existing Agent Master administrator password to enable Admin Review.' : 'Administrator setup required: create and confirm the Agent Master password, then distribute only the configured HTML to agents.');
+    $('agentAdmin').scrollIntoView({block:'start',behavior:'auto'});
+    $('agentAdminPassword').focus({preventScroll:true});
+};
 function agentMessage(text, error = false) { const el = $('agentAdminStatus'); el.textContent = text; el.classList.toggle('warn', error); }
 function gateMessage(text, error = false) { const el = $('agentGateStatus'); el.textContent = text; el.classList.toggle('warn', error); }
-function agentLookupValid() { const code = normalizeAgentCode($('agentCode').value); return validAgentCode(code) && agentMap.has(code) && $('agentName').value === agentMap.get(code); }
-let lastAgentInput = null, lastAgentName = null, lastLookupState = null;
-function syncAgentLookup(commit = false) { const cp = window.reliveCloudProfile; if ((cp === null || cp === void 0 ? void 0 : cp.role) === 'agent') {
-    agentMap.set(cp.agent_code, cp.agent_name);
-    $('agentCode').value = cp.agent_code;
-} const input = $('agentCode'), code = normalizeAgentCode(input.value), name = agentMap.get(code) || '', el = $('agentName'), changed = el.value !== name; if (commit && !input.composing && input.value !== code)
-    input.value = code; const ready = agentMap.size > 0, valid = !!name; const state = valid ? 'verified' : configRestoring || agentRecovery ? 'recovering' : !ready ? 'unavailable' : code ? 'unknown' : 'empty'; if (changed)
-    el.value = name; const status = $('agentLookupStatus'), directory = $('agentDirectoryStatus'); if (lastLookupState !== state || lastAgentInput !== input.value || lastAgentName !== name || directory.dataset.count !== String(agentMap.size)) {
-    status.textContent = valid ? 'Agent Name verified automatically.' : state === 'recovering' ? 'Checking saved agent directory...' : !ready ? 'Agent directory is not available on this device. Open the configured form.' : code ? 'Agent Code not registered. Check the code and tap Check Agent Code if needed.' : 'Enter your registered Agent Code; the name fills automatically.';
-    status.classList.toggle('warn', state === 'unavailable' || state === 'unknown');
-    directory.textContent = ready ? 'Agent Master ready: ' + agentMap.size.toLocaleString('en-IN') + ' registered agent(s). No update or password required for lookup.' : state === 'recovering' ? 'Recovering saved directory...' : 'No saved directory found on this device. Use the administrator-configured HTML.';
-    directory.classList.toggle('warn', state === 'unavailable');
-    directory.dataset.count = String(agentMap.size);
-} input.setCustomValidity(code && !valid ? 'Agent Code is not registered.' : ''); lastAgentInput = input.value; lastAgentName = name; lastLookupState = state; if (changed)
-    invalidatePrepared(); if (typeof refreshMandatoryErrors === 'function') refreshMandatoryErrors(); return valid; }
+// Remember only a code already matched against the selected, registered Agent Master.
+// Cloud identity is always obtained from the authenticated server profile, never from this cache.
+const rememberedAgentKey = 'relive.agent.selection.v44';
+let agentSelectionTouched = false, agentRemembered = false;
+function rememberedAgent() { try { return JSON.parse(localValue(rememberedAgentKey) || 'null'); } catch(e) { return null; } }
+function registeredAgentName(code) { const cp = window.reliveCloudProfile; return cp && cp.role === 'agent' ? (code === normalizeAgentCode(cp.agent_code) ? String(cp.agent_name || '') : '') : (agentMap.get(code) || (embeddedAgent.rows.find(r => r[0] === code) || [null, ''])[1]); }
+function agentLookupValid() { const code = normalizeAgentCode($('agentCode').value), name = registeredAgentName(code); return validAgentCode(code) && !!name && $('agentName').value === name; }
+function restoreRememberedAgent() {
+    const input = $('agentCode'), cp = window.reliveCloudProfile;
+    if (cp && cp.role === 'agent') { agentRemembered = false; return; }
+    const saved = rememberedAgent();
+    if (!agentSelectionTouched && !input.value && saved && (saved.master === agentState.id || (!embeddedAgent.id && saved.master === '' && embeddedAgent.rows.some(r => r[0] === saved.code))) && agentMap.has(saved.code)) { input.value = saved.code; agentRemembered = true; }
+}
+function rememberVerifiedAgent() {
+    const cp = window.reliveCloudProfile;
+    if (cp && cp.role === 'agent') return true;
+    const code = normalizeAgentCode($('agentCode').value);
+    if (!agentLookupValid() || !agentMap.has(code)) return false;
+    try { localStorage.setItem(rememberedAgentKey, JSON.stringify({master:agentState.id, code:code})); agentRemembered = true; $('agentForget').hidden = false; return true; }
+    catch(e) { agentRemembered = false; return false; }
+}
+function forgetRememberedAgent() {
+    try { localStorage.removeItem(rememberedAgentKey); } catch(e) {}
+    agentRemembered = false; agentSelectionTouched = true;
+}
+
+function syncAgentLookup(commit = false) {
+    const cp = window.reliveCloudProfile, cloudAgent = !!cp && cp.role === 'agent', input = $('agentCode');
+    if (cloudAgent) { input.value = normalizeAgentCode(cp.agent_code); input.readOnly = true; }
+    else { restoreRememberedAgent(); }
+    if (commit && input.value !== normalizeAgentCode(input.value)) input.value = normalizeAgentCode(input.value);
+    const valid = window.reliveAgentLookup.lookup();
+    if (valid && !cloudAgent) { const prior=rememberedAgent(); if(!agentRemembered || !prior || prior.code!==normalizeAgentCode(input.value) || prior.master!==agentState.id) rememberVerifiedAgent(); }
+    $('agentForget').hidden = cloudAgent || !rememberedAgent();
+    $('agentRetry').hidden = cloudAgent;
+    const dir = $('agentDirectoryStatus');
+    dir.textContent = cloudAgent ? 'Registered agent verified by the central database.' : 'Agent lookup ready (V54) - ' + agentMap.size + ' registered agent(s). No internet required.';
+    dir.dataset.count = String(agentMap.size);
+    return valid;
+}
 function refreshAgentState() { const saved = latestAgentState(agentState); if (saved === agentState)
     return false; const passwordChanged = saved.hash !== agentState.hash; agentState = saved; agentMap = new Map(saved.rows); if (passwordChanged && agentUnlocked)
     lockAgentMaster(); syncAgentLookup(); renderAgentTable(); return true; }
@@ -2100,41 +2457,21 @@ function refreshAgentState() { const saved = latestAgentState(agentState); if (s
 let agentRecovery = null, lastRecoveryAt = 0, lookupTimer = null;
 function lookupFromCurrentMaster() { if (!agentBusy)
     refreshAgentState(); return syncAgentLookup(true); }
-function scheduleAgentLookup() { clearTimeout(lookupTimer); lookupTimer = setTimeout(() => { if (!syncAgentLookup() && normalizeAgentCode($('agentCode').value))
-    recoverAgentDirectory(false); }, 250); }
 const agentInput = $('agentCode');
-for (const event of ['input', 'keyup', 'change', 'paste', 'cut', 'drop'])
-    agentInput.addEventListener(event, () => { if (!agentInput.composing)
-        syncAgentLookup(); scheduleAgentLookup(); });
-agentInput.addEventListener('compositionstart', () => { agentInput.composing = true; });
-agentInput.addEventListener('compositionend', () => { agentInput.composing = false; syncAgentLookup(); scheduleAgentLookup(); });
-agentInput.addEventListener('blur', () => { agentInput.composing = false; syncAgentLookup(true); if (!agentLookupValid() && normalizeAgentCode(agentInput.value))
-    recoverAgentDirectory(false); });
-agentInput.addEventListener('focus', () => { syncAgentLookup(); if (!agentBusy)
-    refreshAgentState(); if (!agentMap.size)
-    recoverAgentDirectory(false); });
-agentInput.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) {
-    e.preventDefault();
-    syncAgentLookup(true);
-    if (!agentLookupValid())
-        recoverAgentDirectory(true);
-} });
-$('agentRetry').onclick = () => { syncAgentLookup(true); recoverAgentDirectory(true); };
-function resumeAgentLookup() { if (!agentBusy)
-    refreshAgentState(); syncAgentLookup(); recoverAgentDirectory(false); }
-window.addEventListener('pageshow', resumeAgentLookup);
-window.addEventListener('focus', resumeAgentLookup);
-document.addEventListener('visibilitychange', () => { if (!document.hidden)
-    resumeAgentLookup(); });
-window.addEventListener('storage', e => { if (!e.key || e.key.startsWith('relive.agent.master.'))
-    resumeAgentLookup(); });
-// Some iOS keyboard/autofill paths can set the value without emitting input/change.
-setInterval(() => { if (document.hidden || agentInput.composing)
-    return; if (agentInput.value !== lastAgentInput || $('agentName').value !== lastAgentName) {
-    syncAgentLookup();
-    scheduleAgentLookup();
-} if (!configRestoring && normalizeAgentCode(agentInput.value) && !agentLookupValid())
-    recoverAgentDirectory(false); }, 800);
+// One renderer, one input handler. Main application supplies the recovered master only.
+window.reliveAgentLookup.connect(registeredAgentName, function(){
+    if (!agentInput.readOnly) { agentSelectionTouched = true; agentRemembered = false; const code = normalizeAgentCode(agentInput.value); if (code && !registeredAgentName(code) && !agentBusy) refreshAgentState(); }
+}, function(code,name){
+    if (name && !(window.reliveCloudProfile && window.reliveCloudProfile.role === 'agent')) rememberVerifiedAgent();
+    invalidatePrepared(); refreshMandatoryErrors();
+    if (code && !name) { clearTimeout(lookupTimer); lookupTimer = setTimeout(function(){recoverAgentDirectory(false);},350); }
+});
+$('agentRetry').onclick = function(){lookupFromCurrentMaster();recoverAgentDirectory(true).then(function(){syncAgentLookup(true);});};
+$('agentForget').onclick = function(){if(window.reliveCloudProfile && window.reliveCloudProfile.role==='agent')return;forgetRememberedAgent();agentInput.value='';syncAgentLookup();agentInput.focus();};
+function resumeAgentLookup(){if(!agentBusy)refreshAgentState();syncAgentLookup();recoverAgentDirectory(false);}
+window.addEventListener('pageshow',resumeAgentLookup);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)resumeAgentLookup();});
+window.addEventListener('storage',function(e){if(!e.key||e.key.startsWith('relive.agent.master.'))resumeAgentLookup();});
 function agentPersist() { const latest = latestAgentState(agentState); if (latest.id === agentState.id) {
     for (const [code, name] of latest.rows)
         if (!agentMap.has(code))
@@ -2146,8 +2483,8 @@ function agentCrypto() { if (!globalThis.crypto || !crypto.subtle || !crypto.get
     throw Error('Password security requires a compatible secure browser context. Open from an approved HTTPS website.'); return crypto; }
 async function agentHash(password, salt) { const c = agentCrypto(), key = await c.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']); return hexAgent(await c.subtle.deriveBits({ name: 'PBKDF2', salt: agentBytes(salt), iterations: 210000, hash: 'SHA-256' }, key, 256)); }
 function showAgentGate() { const setup = !agentState.hash, changing = agentChanging && agentUnlocked; $('agentGate').hidden = agentUnlocked && !changing; $('agentAdminBody').hidden = !agentUnlocked || changing; $('agentConfirmWrap').hidden = !setup && !changing; $('agentPasswordLabel').textContent = setup || changing ? 'New administrator password' : 'Administrator password'; $('agentAdminPassword').autocomplete = setup || changing ? 'new-password' : 'current-password'; $('agentUnlock').textContent = setup ? 'Set password' : changing ? 'Save new password' : 'Unlock master'; $('agentGateIntro').textContent = setup ? 'First-time setup: choose a password (minimum 8 characters) before sharing this form.' : changing ? 'Choose and confirm a new administrator password. Lock and reopen the updated HTML to use it.' : 'Enter the administrator password to view or edit the Agent Master.'; $('agentAdminPassword').value = ''; $('agentAdminConfirm').value = ''; gateMessage(''); if (agentUnlocked && !changing)
-    renderAgentTable(); }
-function lockAgentMaster() { clearPortableDownload(); agentUnlocked = false; agentChanging = false; $('agentMasterCount').textContent = ''; $('agentAdminStatus').textContent = ''; showAgentGate(); }
+    renderAgentTable(); renderAdminReview(); }
+function lockAgentMaster() { const wasReview = adminReviewActive; adminReviewActive = false; adminReviewRequested = false; clearPortableDownload(); agentUnlocked = false; agentChanging = false; if (wasReview) { clearAllMandatoryErrors(); window.reliveCloseSections(); } $('agentMasterCount').textContent = ''; $('agentAdminStatus').textContent = ''; showAgentGate(); }
 $('agentUnlock').onclick = async () => { if (agentBusy || configRestoring)
     return; refreshAgentState(); const password = $('agentAdminPassword').value, confirmPassword = $('agentAdminConfirm').value, setup = !agentState.hash, change = agentChanging && agentUnlocked; agentBusy = true; $('agentUnlock').disabled = true; try {
     if (setup || change) {
@@ -2174,6 +2511,7 @@ $('agentUnlock').onclick = async () => { if (agentBusy || configRestoring)
     }
     if (!$('agentAdmin').open)
         lockAgentMaster();
+    else startAdminReviewIfRequested();
 }
 catch (e) {
     gateMessage(e.message, true);
@@ -2183,6 +2521,7 @@ catch (e) {
 finally {
     agentBusy = false;
     $('agentUnlock').disabled = false;
+    renderAdminReview();
 } };
 for (const id of ['agentAdminPassword', 'agentAdminConfirm'])
     $(id).addEventListener('keydown', e => { if (e.key === 'Enter') {
@@ -2194,21 +2533,41 @@ $('agentChangePassword').onclick = () => { if (!agentUnlocked)
     return; agentChanging = true; showAgentGate(); };
 $('agentAdmin').addEventListener('toggle', () => { if (!$('agentAdmin').open) {
     clearPortableDownload();
+    adminReviewRequested = false;
     if (agentUnlocked && !agentBusy)
         lockAgentMaster();
 } });
-function renderAgentTable() { if (agentUnlocked)
-    $('agentMasterCount').textContent = agentMap.size.toLocaleString('en-IN') + ' registered agent(s) retained' + (agentStorageOK ? '' : ' | Browser storage unavailable') + '.'; }
+function renderAgentRows(rows, search, body, count, prev, next, page) {
+    const query = U($(search).value), size = 50;
+    const filtered = rows.filter(r => !query || U(r[0]).includes(query) || U(r[1]).includes(query)).sort((a,b) => String(a[0]).localeCompare(String(b[0])));
+    const max = Math.max(0, Math.ceil(filtered.length / size) - 1);
+    page = Math.max(0, Math.min(page, max));
+    const tbody = $(body); tbody.textContent = '';
+    if (!filtered.length) { const tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = 3; td.textContent = rows.length ? 'No matching agents.' : 'No agent records available.'; tr.appendChild(td); tbody.appendChild(tr); }
+    filtered.slice(page*size, (page+1)*size).forEach((r,i) => { const tr = document.createElement('tr'); [String(page*size+i+1), r[0], r[1]].forEach(v => { const td = document.createElement('td'); td.textContent = v == null ? '' : String(v); tr.appendChild(td); }); tbody.appendChild(tr); });
+    $(count).textContent = filtered.length + ' of ' + rows.length + ' agent(s)' + (filtered.length ? ' | Page ' + (page+1) + ' of ' + (max+1) : '') + '.';
+    $(prev).disabled = page === 0; $(next).disabled = page === max; return page;
+}
+let agentListPage = 0;
+function renderAgentTable() {
+    if (!agentUnlocked) { $('agentListRows').textContent = ''; $('agentListSearch').value = ''; $('agentListCount').textContent = ''; $('agentListPrev').disabled = true; $('agentListNext').disabled = true; agentListPage = 0; return; }
+    $('agentMasterCount').textContent = agentMap.size.toLocaleString('en-IN') + ' registered agent(s) retained' + (agentStorageOK ? '' : ' | Browser storage unavailable') + '.';
+    agentListPage = renderAgentRows(Array.from(agentMap.entries()), 'agentListSearch','agentListRows','agentListCount','agentListPrev','agentListNext',agentListPage);
+}
+$('agentListSearch').addEventListener('input', () => { agentListPage = 0; renderAgentTable(); });
+$('agentListPrev').onclick = () => { agentListPage--; renderAgentTable(); };
+$('agentListNext').onclick = () => { agentListPage++; renderAgentTable(); };
 function parseAgentCSV(text) { const rows = parseCSV(text); if (rows.length < 2)
     throw Error('CSV needs a header and at least one agent record.'); const h = rows[0].map(head), codeAliases = ['AGENTCODE', 'EMPLOYEECODE', 'EMPCODE', 'EMPLOYEEID', 'AGENTID'], nameAliases = ['AGENTNAME', 'EMPLOYEENAME', 'EMPNAME'], ci = h.map((v, i) => codeAliases.includes(v) ? i : -1).filter(i => i >= 0), ni = h.map((v, i) => nameAliases.includes(v) ? i : -1).filter(i => i >= 0); if (ci.length !== 1 || ni.length !== 1)
     throw Error('Include one AGENT CODE and one AGENT NAME column (or EMPLOYEE CODE and EMPLOYEE NAME).'); const result = new Map(); for (let i = 1; i < rows.length; i++) {
     const code = normalizeAgentCode(rows[i][ci[0]]), name = normAgentName(rows[i][ni[0]]);
+    if (!code && !name && rows[i].every(v=>!String(v||'').trim())) continue;
     if (!validAgentCode(code) || !validAgentName(name))
         throw Error('Invalid code or name in CSV data row ' + (i + 1) + '. No records changed.');
     if (result.has(code) && result.get(code) !== name)
         throw Error('Conflicting names for Agent Code ' + code + '. No records changed.');
     result.set(code, name);
-} return result; }
+} if (!result.size) throw Error('No valid agent records in the CSV. No records changed.'); return result; }
 $('agentMasterFile').onchange = async (e) => { const file = e.target.files[0]; e.target.value = ''; if (!agentUnlocked || !file)
     return; try {
     const imported = parseAgentCSV(await fileRead(file, true));
@@ -2243,7 +2602,7 @@ $('agentSavePortable').onclick = () => { if (!agentUnlocked)
     agentMessage('Import at least one agent before saving a configured form.', true);
     return;
 } const copy = cleanFormTemplate.cloneNode(true); writeAgentPayload(copy); writeDetailsPayload(copy); if (masterLoaded)
-    copy.querySelector('#embeddedBranches').textContent = JSON.stringify({ source: masterSource, complete: fullBranchMaster, rows: branchMasterRows }).replace(/</g, '\\u003c'); const blob = new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }); presentPortableDownload(blob, 'Relive_Agent_Checklist_Configured_v33.html'); agentMessage('Configured HTML ready. Tap Save / Download HTML.' + (detailsConfig() ? ' Both setups included. Share only with authorised agents.' : ' Set up All Details and download the fully configured HTML before distributing.')); };
+    copy.querySelector('#embeddedBranches').textContent = JSON.stringify({ source: masterSource, complete: fullBranchMaster, rows: branchMasterRows }).replace(/</g, '\\u003c'); const blob = new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }); presentPortableDownload(blob, 'Relive_Agent_Checklist_Configured_v54.html'); agentMessage('Configured HTML ready. Tap Save / Download HTML.' + (detailsConfig() ? ' Both setups included. Share only with authorised agents.' : ' Set up All Details and download the fully configured HTML before distributing.')); };
 // Encrypted local All Details sheet. The administrator password protects the private key;
 // agents encrypt each checklist using a random AES key wrapped with the public key.
 let detailsPrivate = null, lastSavedId = '', lastSavedSignature = '', detailRows = [], detailPage = 0, detailErrors = 0, detailSession = 0, detailRefreshToken = 0, detailBusy = false, detailFile = null, detailsUnlockBusy = false;
@@ -2622,7 +2981,7 @@ $('detailsSavePortable').onclick = () => { if (!detailsPrivate)
     detailsMessage('Import the approved Agent Master before distributing this HTML.', true);
     return;
 } const copy = cleanFormTemplate.cloneNode(true); writeAgentPayload(copy); writeDetailsPayload(copy); if (masterLoaded)
-    copy.querySelector('#embeddedBranches').textContent = JSON.stringify({ source: masterSource, complete: fullBranchMaster, rows: branchMasterRows }).replace(/</g, '\\u003c'); presentDetailsFile(new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }), 'Relive_Agent_Checklist_Configured_v33.html'); detailsMessage('Configured HTML prepared. Tap Save / Download or Share file. Distribute this same file to every agent. The registered agent lookup and encrypted All Details key configuration are included. Saved records are not included.'); };
+    copy.querySelector('#embeddedBranches').textContent = JSON.stringify({ source: masterSource, complete: fullBranchMaster, rows: branchMasterRows }).replace(/</g, '\\u003c'); presentDetailsFile(new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }), 'Relive_Agent_Checklist_Configured_v54.html'); detailsMessage('Configured HTML prepared. Tap Save / Download or Share file. Distribute this same file to every agent. The registered agent lookup and encrypted All Details key configuration are included. Saved records are not included.'); };
 function transferBox(box) { return { iv: toBase64(box.iv), cipher: toBase64(box.cipher) }; }
 function readTransferBox(box) { if (!box || typeof box.iv !== 'string' || typeof box.cipher !== 'string')
     throw Error('Invalid encrypted data.'); const iv = fromBase64(box.iv), cipher = fromBase64(box.cipher); if (iv.length !== 12 || cipher.length < 16)
@@ -2748,7 +3107,7 @@ $('agentUpgradeFile').onchange = async (e) => { const file = e.target.files[0]; 
     markMobileCopy(copy);
     if (oldBranches && Array.isArray(oldBranches.rows) && oldBranches.rows.length)
         put('embeddedBranches', oldBranches);
-    presentPortableDownload(new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }), 'Relive_Agent_Checklist_Configured_v33.html');
+    presentPortableDownload(new Blob(['<!doctype html>\n', copy.outerHTML], { type: 'text/html;charset=utf-8' }), 'Relive_Agent_Checklist_Configured_v54.html');
     status.textContent = 'Recovered HTML ready to download, with ' + master.rows.length + ' registered agent(s). ' + (carryDetails ? 'Existing All Details configuration preserved.' : 'Set up All Details before sharing with agents.') + ' Open the downloaded file and check the code lookup. Your old HTML and browser records have not been changed.';
 }
 catch (err) {
@@ -2818,7 +3177,7 @@ function queueConfigBackup() { const master = agentState, details = null; mirror
 function masterFromMirror(backup, base) { const snapshots = [...backup.entries()].filter(([k, v]) => k.startsWith('master:') && validAgentState(v)).map(([k, v]) => v); if (!base.id) {
     const active = backup.get('master:active'), ids = [...new Set(snapshots.filter(x => x.rows.length).map(x => x.id))];
     base = snapshots.find(x => x.id === active && x.rows.length) || (ids.length === 1 ? snapshots.find(x => x.id === ids[0]) : base) || base;
-} return base.id ? mergeMasterSnapshots([base, ...snapshots], base) : base; }
+} return retainEmbeddedAgentRows(base.id ? mergeMasterSnapshots([base, ...snapshots], base) : base); }
 function recoverAgentDirectory(force = false) { if (configRestoring || agentBusy)
     return Promise.resolve(false); if (agentRecovery)
     return agentRecovery; if (!force && Date.now() - lastRecoveryAt < 4000)
@@ -2876,7 +3235,7 @@ async function restoreConfiguration() {
         syncAgentLookup();
         queueConfigBackup();
         $('runtimeStatus').classList.add('ready');
-        $('runtimeStatus').textContent = 'Form ready - Android + Apple GPS | Shared All Details v38. Enter your Agent Code; the name fills automatically. ' + (detailsConfig() ? 'Connect to central All Details above before saving.' : 'Encryption configuration unavailable.');
+        $('runtimeStatus').textContent = 'Form ready - Android + Apple GPS | Shared All Details v54. Agent Code Lookup is available above the checklist. ' + 'Enter Agent Code to fill Agent Name. ' + (cloudConfigured ? 'Central saving requires a connected device.' : 'Excel/ZIP export is available; central saving is not configured.');
     }
 }
 showAgentGate();
@@ -2965,6 +3324,8 @@ const cloudSessionKey = 'relive.cloud.session.v28.' + cloudURL;
 const cloudChunkSize = 4 * 1024 * 1024;
 const cloudBucket = 'relive-encrypted';
 let cloudSession = null, cloudProfile = null, cloudRefresh = null, cloudPending = null, cloudRows = new Map(), cloudDeletingWarning = '', cloudConnecting = false;
+let cloudRestoring = false;
+const cloudRememberedCodeKey = 'relive.cloud.last-agent.v44.' + cloudURL;
 function cloudStatus(text, error = false) { $('cloudStatus').textContent = text; $('cloudStatus').classList.toggle('warn', error); }
 function cloudPersist() { try {
     if (cloudSession)
@@ -2988,8 +3349,8 @@ finally {
 async function cloudJSONResponse(res) { let d; try {
     d = await res.json();
 }
-catch (_a) { } if (!res.ok)
-    throw Error(res.status === 401 ? 'Sign-in expired. Connect again above.' : res.status === 403 ? 'Access denied. Contact your administrator.' : ((d === null || d === void 0 ? void 0 : d.message) || (d === null || d === void 0 ? void 0 : d.msg) || (d === null || d === void 0 ? void 0 : d.error_description) || 'Cloud request failed (' + res.status + ').')); return d; }
+catch (_a) { } if (!res.ok) {
+    const err = Error(res.status === 401 ? 'Sign-in expired. Connect again above.' : res.status === 403 ? 'Access denied. Contact your administrator.' : ((d === null || d === void 0 ? void 0 : d.message) || (d === null || d === void 0 ? void 0 : d.msg) || (d === null || d === void 0 ? void 0 : d.error_description) || 'Cloud request failed (' + res.status + ').')); err.httpStatus = res.status; throw err; } return d; }
 async function cloudAuth(grant, body) { return cloudJSONResponse(await cloudFetch('/auth/v1/token?grant_type=' + grant, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })); }
 async function cloudToken(force = false) { if (!cloudSession)
     throw Error('Connect your device using the sign-in section above.'); if (!force && cloudSession.expires_at > Math.floor(Date.now() / 1000) + 60)
@@ -3000,7 +3361,7 @@ async function cloudToken(force = false) { if (!cloudSession)
         return cloudSession.access_token;
     }
     catch (e) {
-        if (/connection failed/i.test(e.message))
+        if (!([400, 401, 403].includes(e.httpStatus)))
             throw e;
         cloudProfile = null;
         cloudSession = null;
@@ -3013,20 +3374,46 @@ async function cloudToken(force = false) { if (!cloudSession)
 async function cloudRequest(path, options = {}) { const res = await cloudFetch(path, options, await cloudToken()); if (res.status === 401 && cloudSession)
     return cloudFetch(path, options, await cloudToken(true)); return res; }
 async function cloudJSON(path, options = {}) { return cloudJSONResponse(await cloudRequest(path, options)); }
-function cloudUI() { const p = cloudProfile, connected = !!p; window.reliveCloudProfile = p; $('cloudLoginFields').hidden = connected; $('cloudLogout').hidden = !connected; $('cloudLogin').disabled = !cloudConfigured || cloudConnecting; $('cloudAccount').textContent = connected ? (p.role === 'admin' ? 'Administrator connected' : p.agent_code + ' - ' + p.agent_name) : ''; $('allDetails').hidden = (p === null || p === void 0 ? void 0 : p.role) !== 'admin'; $('agentAdmin').hidden = (p === null || p === void 0 ? void 0 : p.role) !== 'admin'; $('agentCode').readOnly = !!p && p.role === 'agent'; if ((p === null || p === void 0 ? void 0 : p.role) === 'agent') {
-    $('agentCode').value = p.agent_code;
-    agentMap.set(p.agent_code, p.agent_name);
+let centralAgentRows = [], centralAgentPage = 0, centralAgentRequest = 0;
+function clearCentralAgentList() { centralAgentRequest++; centralAgentRows = []; centralAgentPage = 0; $('centralAgentRows').textContent = ''; $('centralAgentSearch').value = ''; $('centralAgentCount').textContent = 'Select Load / Refresh to check central registrations.'; $('centralAgentStatus').textContent = ''; $('centralAgentRefresh').disabled = false; $('centralAgentPrev').disabled = true; $('centralAgentNext').disabled = true; }
+function renderCentralAgentList() { if (!cloudProfile || cloudProfile.role !== 'admin') { clearCentralAgentList(); return; } centralAgentPage = renderAgentRows(centralAgentRows,'centralAgentSearch','centralAgentRows','centralAgentCount','centralAgentPrev','centralAgentNext',centralAgentPage); }
+async function loadCentralAgentList() {
+    if (!cloudProfile || cloudProfile.role !== 'admin') return;
+    const request = ++centralAgentRequest, owner = cloudProfile.user_id, all = [];
+    $('centralAgentRefresh').disabled = true; $('centralAgentStatus').textContent = 'Loading agent registrations...';
+    try {
+        let last = ''; const pageSize = 100;
+        for (;;) {
+            const page = await cloudJSON('/rest/v1/relive_users?select=user_id,agent_code,agent_name&role=eq.agent&order=user_id.asc&limit='+pageSize+(last?'&user_id=gt.'+encodeURIComponent(last):''));
+            if (request !== centralAgentRequest || !cloudProfile || cloudProfile.role !== 'admin' || cloudProfile.user_id !== owner) return;
+            if (!Array.isArray(page)) throw Error('Unexpected agent-list response.');
+            for (const r of page) if (r.agent_code && r.agent_name) all.push([r.agent_code,r.agent_name]);
+            if (page.length < pageSize) break;
+            const cursor = page[page.length-1].user_id; if (!cursor || cursor === last) throw Error('Cannot continue agent-list pagination.'); last = cursor;
+        }
+        centralAgentRows = all; centralAgentPage = 0; renderCentralAgentList();
+        $('centralAgentStatus').textContent = all.length ? 'Agent registrations loaded. Only records permitted by the server are shown.' : 'No agent registrations returned. Verify the central user table and administrator read permissions.';
+    } catch(e) { if(request===centralAgentRequest) { centralAgentRows=[]; centralAgentPage=0; renderCentralAgentList(); $('centralAgentStatus').textContent = 'Unable to load central agent list: '+e.message; } }
+    finally { if(request===centralAgentRequest) $('centralAgentRefresh').disabled = false; }
+}
+$('centralAgentRefresh').onclick = loadCentralAgentList;
+$('centralAgentSearch').addEventListener('input', () => { centralAgentPage = 0; renderCentralAgentList(); });
+$('centralAgentPrev').onclick = () => { centralAgentPage--; renderCentralAgentList(); };
+$('centralAgentNext').onclick = () => { centralAgentPage++; renderCentralAgentList(); };
+$('centralAgentList').addEventListener('toggle', () => { if (!$('centralAgentList').open) clearCentralAgentList(); });
+function cloudUI() { const p = cloudProfile, connected = !!p; $('cloudPanel').hidden = !cloudConfigured; $('saveDetails').hidden = !cloudConfigured; $('exportExcel').classList.toggle('primary', !cloudConfigured); $('saveModeNotice').textContent = cloudConfigured ? 'Central Save adds a new horizontal row after device authentication.' : 'Central saving is not configured in this HTML. Use Prepare Excel with images or ZIP to export your completed checklist. No shared record is created by export.'; if (!cloudConfigured) $('transferStatus').textContent = 'Central saving is not configured. Existing local encrypted backups, if any, can still be downloaded.'; window.reliveCloudProfile = p; $('cloudLoginFields').hidden = connected; $('cloudLogout').hidden = !connected; $('cloudLogin').disabled = !cloudConfigured || cloudConnecting || cloudRestoring; $('cloudReconnect').hidden = connected || !cloudConfigured || !cloudSession || cloudRestoring; $('cloudAccount').textContent = connected ? (p.role === 'admin' ? 'Administrator connected' : p.agent_code + ' - ' + p.agent_name) : ''; $('allDetails').hidden = (p === null || p === void 0 ? void 0 : p.role) !== 'admin'; $('agentAdmin').hidden = cloudConfigured && (!p || p.role !== 'admin'); $('agentListAccessNote').textContent = cloudConfigured ? 'Unlock the local Agent Master to check its agent codes and names. Central registrations are shown in the separate Central Agent List.' : 'Central database is not configured. This is the local master only. Unlock with your existing Agent Master password, or set a new local password for initial setup. This does not grant central access.'; $('centralAgentList').hidden = !p || p.role !== 'admin'; if (!p || p.role !== 'admin') { $('centralAgentList').open = false; clearCentralAgentList(); if (cloudConfigured && agentUnlocked) lockAgentMaster(); } $('agentCode').readOnly = !!p && p.role === 'agent'; if ((p === null || p === void 0 ? void 0 : p.role) === 'agent') {
+    $('agentCode').value = normalizeAgentCode(p.agent_code);
+    try { localStorage.setItem(cloudRememberedCodeKey, normalizeAgentCode(p.agent_code)); } catch(e) {}
     syncAgentLookup(true);
-} if (!connected)
-    $('agentCode').readOnly = false; }
-async function cloudLoadProfile() { const rows = await cloudJSON('/rest/v1/relive_users?select=user_id,role,agent_code,agent_name&limit=1'); if (!Array.isArray(rows) || rows.length !== 1 || !['agent', 'admin'].includes(rows[0].role))
-    throw Error('This account is not registered as an active Relive user. Contact the administrator.'); cloudProfile = rows[0]; cloudUI(); cloudStatus('Connected to central All Details. No password is required when saving.'); }
+} if (!connected) { $('agentCode').readOnly = false; syncAgentLookup(); } }
+async function cloudLoadProfile() { const user = await cloudJSON('/auth/v1/user'); if (!user || !user.id) throw Error('Cannot verify the signed-in user.'); const rows = await cloudJSON('/rest/v1/relive_users?select=user_id,role,agent_code,agent_name&user_id=eq.' + encodeURIComponent(user.id) + '&limit=1'); if (!Array.isArray(rows) || rows.length !== 1 || (rows[0].user_id !== user.id || !['agent', 'admin'].includes(rows[0].role)))
+    { const err = Error('This account is not registered as an active Relive user. Contact the administrator.'); err.httpStatus = 403; throw err; } cloudProfile = rows[0]; cloudUI(); cloudStatus('Connected to central All Details. No password is required when saving.'); }
 async function cloudLogin() {
     if (!cloudConfigured) {
         cloudStatus('Central database not configured. Administrator must complete V30 or later setup first.', true);
         return;
     }
-    if (cloudConnecting || cloudProfile)
+    if (cloudConnecting || cloudRestoring || cloudProfile)
         return;
     cloudConnecting = true;
     $('cloudLogin').disabled = true;
@@ -3086,28 +3473,30 @@ async function cloudLogout() { if (exporting || detailBusy) {
     if (cloudSession)
         await cloudRequest('/auth/v1/logout?scope=local', { method: 'POST' });
 }
-catch (_a) { } lockDetails(); cloudSession = null; cloudProfile = null; cloudPending = null; cloudRows.clear(); cloudPersist(); cloudUI(); cloudStatus('Disconnected. Sign in before saving another record.', true); location.reload(); }
-async function cloudInit() { if (!cloudConfigured) {
-    cloudStatus('CENTRAL DATABASE NOT CONNECTED. Complete the administrator setup before using this form.', true);
-    cloudUI();
-    return;
-} try {
-    cloudSession = JSON.parse(localStorage.getItem(cloudSessionKey) || 'null');
-}
-catch (_a) { } if (cloudSession === null || cloudSession === void 0 ? void 0 : cloudSession.access_token) {
+catch (_a) { } lockDetails(); forgetRememberedAgent(); try { localStorage.removeItem(cloudRememberedCodeKey); } catch(e) {} $('agentCode').value = ''; cloudSession = null; cloudProfile = null; cloudPending = null; cloudRows.clear(); cloudPersist(); cloudUI(); cloudStatus('Disconnected. Sign in before saving another record.', true); location.reload(); }
+async function cloudInit() {
+    if (!cloudConfigured) { cloudStatus('CENTRAL DATABASE NOT CONNECTED. Complete the administrator setup before using this form.', true); cloudUI(); return; }
+    if (cloudRestoring || cloudConnecting || cloudProfile) return;
     try {
-        await cloudLoadProfile();
-        return;
-    }
-    catch (_b) {
-        cloudSession = null;
+        if (!cloudSession) cloudSession = JSON.parse(localStorage.getItem(cloudSessionKey) || 'null');
+        const priorCode = localValue(cloudRememberedCodeKey);
+        if (!$('cloudAgentCode').value && validAgentCode(priorCode || '')) $('cloudAgentCode').value = priorCode;
+    } catch(e) {}
+    if (!cloudSession || !cloudSession.access_token) { cloudUI(); cloudStatus('Enter your registered Agent Code and one-time activation code to connect this device. Save does not ask for a password.'); return; }
+    cloudRestoring = true; cloudUI(); cloudStatus('Restoring your registered device and Agent Code...');
+    try { await cloudLoadProfile(); }
+    catch(e) {
         cloudProfile = null;
-        cloudPersist();
-    }
-} cloudUI(); cloudStatus('Enter your registered Agent Code and one-time activation code to connect this device. Save does not ask for a password.'); }
+        if ([401,403].includes(e.httpStatus) || !cloudSession) { cloudSession = null; cloudPersist(); cloudStatus('Device verification expired or access was denied. Connect again with a valid activation code.', true); }
+        else { cloudStatus('Could not restore the device yet. Your saved connection is retained. Check internet and tap Retry device connection.', true); }
+    } finally { cloudRestoring = false; cloudUI(); }
+}
+$('cloudReconnect').onclick = cloudInit;
+window.addEventListener('online', () => { if (cloudSession && !cloudProfile) cloudInit(); });
+window.addEventListener('pageshow', () => { if (cloudSession && !cloudProfile) cloudInit(); });
 function cloudRequire(admin = false) { if (!cloudConfigured)
     throw Error('Central database is not configured. Contact your administrator.'); if (!cloudProfile)
-    throw Error('Connect your device in Central All Details above, then retry.'); if (admin && cloudProfile.role !== 'admin')
+    throw Error('Connect your authorised device in the Central database connection section, then retry. Agent lookup itself needs no activation code.'); if (admin && cloudProfile.role !== 'admin')
     throw Error('Administrator access is required.'); return cloudProfile; }
 function cloudHeader(row) { return { id: row.id, wrappedKey: fromBase64(row.wrapped_key), iv: fromBase64(row.record_iv), cipher: fromBase64(row.record_cipher).buffer, serverAgentCode: row.agent_code }; }
 const cloudSelect = 'id,vault,owner_id,agent_code,wrapped_key,record_iv,record_cipher,attachments,created_at';
@@ -3215,9 +3604,12 @@ setInterval(() => { if (!document.hidden && (cloudProfile === null || cloudProfi
 mandatoryForm.classList.add('step-navigation-ready');
 window.reliveUpdateSteps();
 window.reliveAppStarted = true;
+$('pinMasterDownload').addEventListener('click',downloadOfflinePinForm);
+updatePinCoverage();
+if(!embeddedPinDirectory.complete)pinMasterRestore();
 if (window.reliveReportBoot)
     window.reliveReportBoot();
-$('photoRuntimeStatus').textContent = 'Use the actual file chooser under Take Selfie or Choose Selfie. Close the live camera before using either chooser. On iPhone, capture GPS separately after the selfie.';
+$('photoRuntimeStatus').textContent = 'Tap the visible file chooser under Take Selfie to open the phone camera, or Open Front Camera (Live) to take a selfie inside this page. Choose Selfie opens the photo library. On iPhone, capture GPS separately after the selfie. A selfie is required before Next or Save.';
 // If a file was selected while the page was initializing, attach it now.
 for (const [key] of photoDefs)
     for (const suffix of ['Camera', 'Upload']) {
